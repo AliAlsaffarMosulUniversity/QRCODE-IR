@@ -1,0 +1,8 @@
+numpy
+scipy
+tensorflow-cpu==2.22.1
+opencv-contrib-python-headless==4.11.0.86
+zxing-cpp
+pyzbar
+qrcode
+matplotlib

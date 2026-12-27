@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+train.npz
+im.bin
+/val/
+/test/
+/real/
+/sweep/
+motion_tmp/
+/zxing/
+/*_w.npz
+/*_log.npy
