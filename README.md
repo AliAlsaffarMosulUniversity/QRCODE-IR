@@ -63,3 +63,14 @@ Network M is trained with `gen_motion.py 5000` and `train_motion.py 100`.
 `jsqr.cjs` is jsQR (https://github.com/cozmo/jsQR). `detect.*` and `sr.*` are the WeChat QR models (https://github.com/WeChatCV/opencv_3rdparty). Each keeps its own licence.
 
 The code was written and the experiments were run with the help of Claude (Anthropic).
+
+
+## BoofCV test (real photographs, mixed degradations)
+
+Protocol: `PROTOCOL_BOOFCV.md` (committed before any image was decoded). Results: `results/boofcv_summary.txt`.
+
+    python boofcv_run.py qrcodes_v4.zip single boofcv/single.jsonl 120
+    python boofcv_run.py qrcodes_v4.zip codes boofcv/codes.jsonl 120
+    python boofcv_analyse.py boofcv/single.jsonl boofcv/codes.jsonl
+
+The photographs come from boofcv.org and are not redistributed. The reference lists in `boofcv/` come from github.com/libscanner/qr-benchmark (MIT-0).

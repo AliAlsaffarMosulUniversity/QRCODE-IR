@@ -1,0 +1,71 @@
+
+== boofcv/single.jsonl 533 in 533 photographs; with a reference payload 464
+jsqr original 220 41.3 [37.1 45.4]
+jsqr first cascade 282 52.9 [48.6 57. ]
+jsqr classical cascade 274 51.4 [47.1 55.7]
+jsqr application policy 301 56.5 [52.3 60.6]
+jsqr motion cascade 267 50.1 [45.8 54.4]
+zxing original 360 67.5 [63.6 71.5]
+zxing first cascade 382 71.7 [67.7 75.4]
+zbar original 253 47.5 [43.2 51.8]
+zbar first cascade 313 58.7 [54.6 62.9]
+opencv original 185 34.7 [30.8 38.6]
+opencv first cascade 257 48.2 [44.1 52.3]
+wechat original 363 68.1 [64.2 72. ]
+wechat first cascade 379 71.1 [67.4 74.9]
+('opencv', 'first cascade') vs ('opencv', 'original') 13.5 [10.7 16.5] 72 / 0 p=4.2e-22 adj=3.4e-21
+('jsqr', 'first cascade') vs ('jsqr', 'original') 11.6 [ 9.  14.4] 62 / 0 p=4.3e-19 adj=3e-18
+('zbar', 'first cascade') vs ('zbar', 'original') 11.3 [ 8.4 14.1] 60 / 0 p=1.7e-18 adj=1e-17
+('zxing', 'first cascade') vs ('zxing', 'original') 4.1 [2.4 5.8] 22 / 0 p=4.8e-07 adj=2.4e-06
+('wechat', 'first cascade') vs ('wechat', 'original') 3.0 [1.7 4.5] 16 / 0 p=3.1e-05 adj=0.00012
+('jsqr', 'first cascade') vs ('jsqr', 'motion cascade') 2.8 [0.8 5.1] 24 / 9 p=0.014 adj=0.041
+('jsqr', 'first cascade') vs ('jsqr', 'application policy') -3.6 [-6.8 -0.6] 26 / 45 p=0.032 adj=0.064
+('jsqr', 'first cascade') vs ('jsqr', 'classical cascade') 1.5 [-0.4  3.6] 19 / 11 p=0.2 adj=0.2
+blurred        41 original:26 first cascade:30 classical cascade:29 application policy:27 motion cascade:30
+bright_spots   1 original:1 first cascade:1 classical cascade:1 application policy:1 motion cascade:1
+close          42 original:9 first cascade:14 classical cascade:11 application policy:24 motion cascade:12
+curved         57 original:25 first cascade:30 classical cascade:29 application policy:31 motion cascade:32
+damaged        45 original:2 first cascade:4 classical cascade:5 application policy:8 motion cascade:6
+glare          53 original:13 first cascade:22 classical cascade:24 application policy:20 motion cascade:19
+high_version   31 original:2 first cascade:2 classical cascade:2 application policy:2 motion cascade:2
+monitor        25 original:0 first cascade:1 classical cascade:2 application policy:18 motion cascade:2
+nominal        101 original:82 first cascade:91 classical cascade:93 application policy:92 motion cascade:91
+noncompliant   53 original:17 first cascade:34 classical cascade:31 application policy:31 motion cascade:26
+pathological   26 original:14 first cascade:22 classical cascade:16 application policy:16 motion cascade:16
+perspective    43 original:21 first cascade:21 classical cascade:21 application policy:21 motion cascade:21
+shadows        15 original:8 first cascade:10 classical cascade:10 application policy:10 motion cascade:9
+payloads outside the list: Counter({('zbar', 'first cascade'): 15, ('zbar', 'original'): 12, ('jsqr', 'motion cascade'): 6, ('wechat', 'first cascade'): 6, ('jsqr', 'first cascade'): 4, ('zxing', 'first cascade'): 4, ('jsqr', 'classical cascade'): 3, ('jsqr', 'application policy'): 2, ('opencv', 'first cascade'): 2, ('jsqr', 'original'): 1, ('wechat', 'original'): 1})
+
+== boofcv/codes.jsonl 908 in 185 photographs; with a reference payload 897
+jsqr original 684 75.3 [63.9 82.7]
+jsqr first cascade 780 85.9 [79.  90.5]
+jsqr classical cascade 776 85.5 [78.2 90. ]
+jsqr application policy 745 82.0 [73.4 87.7]
+zxing original 766 84.4 [76.6 89.5]
+zxing first cascade 839 92.4 [88.  95.3]
+zbar original 612 67.4 [58.1 74.7]
+zbar first cascade 809 89.1 [83.4 92.8]
+opencv original 676 74.4 [63.7 81.4]
+opencv first cascade 739 81.4 [72.1 87.3]
+wechat original 799 88.0 [81.7 91.8]
+wechat first cascade 824 90.7 [85.8 94. ]
+('zbar', 'first cascade') vs ('zbar', 'original') 21.7 [15.9 27.8] 197 / 0 p=1e-59 adj=7e-59
+('jsqr', 'first cascade') vs ('jsqr', 'original') 10.6 [ 7.1 16. ] 96 / 0 p=2.5e-29 adj=1.5e-28
+('zxing', 'first cascade') vs ('zxing', 'original') 8.0 [ 5.  12.7] 73 / 0 p=2.1e-22 adj=1.1e-21
+('opencv', 'first cascade') vs ('opencv', 'original') 6.9 [ 4.7 10. ] 63 / 0 p=2.2e-19 adj=8.7e-19
+('wechat', 'first cascade') vs ('wechat', 'original') 2.8 [1.5 4.6] 25 / 0 p=6e-08 adj=1.8e-07
+('jsqr', 'first cascade') vs ('jsqr', 'application policy') 3.9 [1.7 6.8] 50 / 15 p=1.6e-05 adj=3.1e-05
+('jsqr', 'first cascade') vs ('jsqr', 'classical cascade') 0.4 [-1.2  2.2] 25 / 21 p=0.66 adj=0.66
+blurred        32 original:6 first cascade:13 classical cascade:12 application policy:9
+bright_spots   97 original:28 first cascade:66 classical cascade:58 application policy:50
+brightness     85 original:53 first cascade:74 classical cascade:70 application policy:64
+curved         20 original:2 first cascade:3 classical cascade:2 application policy:2
+damaged        9 original:9 first cascade:9 classical cascade:9 application policy:9
+glare          6 original:2 first cascade:4 classical cascade:3 application policy:2
+high_version   9 original:0 first cascade:3 classical cascade:2 application policy:2
+lots           425 original:422 first cascade:424 classical cascade:424 application policy:423
+nominal        54 original:34 first cascade:40 classical cascade:47 application policy:40
+noncompliant   28 original:17 first cascade:22 classical cascade:26 application policy:25
+rotations      133 original:101 first cascade:112 classical cascade:113 application policy:109
+shadows        10 original:10 first cascade:10 classical cascade:10 application policy:10
+payloads outside the list: Counter({('wechat', 'first cascade'): 16, ('zxing', 'first cascade'): 10, ('jsqr', 'first cascade'): 9, ('zbar', 'first cascade'): 8, ('wechat', 'original'): 8, ('opencv', 'first cascade'): 5, ('jsqr', 'classical cascade'): 4, ('opencv', 'original'): 2, ('jsqr', 'application policy'): 1})
