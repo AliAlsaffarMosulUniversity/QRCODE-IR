@@ -13,7 +13,7 @@ Reading rate on 1,350 synthetic test images (nine conditions):
 | WeChat detector alone | 79.3% |
 | Proposed cascade + jsQR | 87.0% |
 
-On 179 real photographs from the ZXing project, most of them easy, jsQR went from 153 to 158 images read. The large gains are so far shown on synthetic images only.
+On 179 real photographs from the ZXing project, most of them easy, jsQR went from 153 to 158 images read. On severe real motion blur the gains are smaller; see below.
 
 ![Reading rate by condition](figures/fig3.png)
 
@@ -38,11 +38,25 @@ To recompute the published statistics without running the networks:
 
 For `real`, clone https://github.com/zxing/zxing into this folder, or set `ZXING_DIR` to where it is.
 
-## Run the 955-photo motion-blur benchmark
+## Real motion blur: 955-photo benchmark
 
-Download QR_DEB_TRL_DATASET (Zeng et al., CC BY 4.0; link in https://github.com/zengzhi2015/qr-deblur), then:
+Download QR_DEB_TRL_DATASET (Zeng et al., CC BY 4.0; link in https://github.com/zengzhi2015/qr-deblur). Then:
 
-    python eval_motion.py path/to/QR_DEB_TRL_DATASET
+    python bench2.py path/to/QR_DEB_TRL_DATASET test.jsonl 600 test
+    python analyse_motion.py test.jsonl
+
+`dev_ids.txt` lists the 228 photographs used for design; the other 727 are the test set. `PROTOCOL.md` was committed before the test. One test photograph (s01_zoom_031) had been processed earlier with networks G and S to check the script; it was not read then or in the test.
+
+| jsQR on 727 real photographs | Reading rate |
+| --- | --- |
+| Original photograph | 7.0% |
+| Classical cascade | 15.1% |
+| Networks G and S | 17.7% |
+| Network M | 22.3% |
+
+Dedicated deblurring methods report far higher rates on this benchmark. All results are in `results/motion_benchmark/summary.csv`.
+
+Network M is trained with `gen_motion.py 5000` and `train_motion.py 100`.
 
 ## Third-party files
 

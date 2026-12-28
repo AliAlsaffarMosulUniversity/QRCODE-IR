@@ -13,7 +13,7 @@ def runm(g):
     return np.clip(o[...,0]*255,0,255).astype(np.uint8),(255/(1+np.exp(-o[...,1]))).astype(np.uint8)
 norm=lambda t:t.strip().replace("\r\n","\n")
 dev=set(open("dev_ids.txt").read().split());Z={}
-for z in zips:
+for z in [q for p in zips for q in sorted(glob.glob(p))]:
     f=zipfile.ZipFile(z)
     for n in f.namelist():Z[os.path.basename(n)]=(f,n)
 def load(r):

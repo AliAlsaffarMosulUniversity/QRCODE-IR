@@ -1,0 +1,14 @@
+decoder,method,read,total,rate_percent,ci_low,ci_high,translation,zoom,rotation,free
+jsQR,original,51,727,7.0,5.2,8.9,5.6,12.4,7.8,2.2
+jsQR,application policy,81,727,11.1,8.9,13.5,10.1,15.6,13.9,4.9
+jsQR,classical cascade,110,727,15.1,12.7,17.7,11.2,23.7,20.6,4.9
+jsQR,networks G and S,129,727,17.7,15.0,20.5,11.8,24.7,25.6,8.7
+jsQR,network M,162,727,22.3,19.3,25.4,16.9,30.6,29.4,12.0
+ZXing-C++,original,98,727,13.5,11.0,16.0,11.2,16.7,20.0,6.0
+ZXing-C++,network M,177,727,24.3,21.3,27.5,16.9,34.4,32.2,13.7
+ZBar,original,59,727,8.1,6.2,10.2,10.1,12.4,7.2,2.7
+ZBar,network M,194,727,26.7,23.5,30.0,18.0,35.5,38.9,14.2
+OpenCV,original,55,727,7.6,5.6,9.5,10.1,11.3,5.0,3.8
+OpenCV,network M,118,727,16.2,13.5,19.0,11.8,25.3,20.0,7.7
+WeChat,original,145,727,19.9,17.1,22.8,13.5,31.2,27.2,7.7
+WeChat,network M,237,727,32.6,29.2,36.2,19.7,44.6,48.9,16.9
