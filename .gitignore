@@ -10,3 +10,5 @@ motion_tmp/
 /zxing/
 /*_w.npz
 /*_log.npy
+tmp_b*/
+boofcv/*.jsonl
