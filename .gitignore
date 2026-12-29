@@ -12,3 +12,5 @@ motion_tmp/
 /*_log.npy
 tmp_b*/
 boofcv/*.jsonl
+tmp_seed/
+seeds/tmp_*
