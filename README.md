@@ -74,3 +74,11 @@ Protocol: `PROTOCOL_BOOFCV.md` (committed before any image was decoded). Results
     python boofcv_analyse.py boofcv/single.jsonl boofcv/codes.jsonl
 
 The photographs come from boofcv.org and are not redistributed. The reference lists in `boofcv/` come from github.com/libscanner/qr-benchmark (MIT-0).
+
+## Data
+
+The images and per-image results are on the [`data` branch](https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR/tree/data) (about 760 MB): the synthetic test, validation and severity sets, the 955 motion-blurred photographs (Zeng et al., CC BY 4.0, reduced to grey level at 1000 pixels) and the ZXing test images (Apache License 2.0). The BoofCV photographs must be downloaded from their author.
+
+    git clone --single-branch --branch data https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR.git QRCODE-IR-data
+
+To fetch the code without the images, add `--single-branch` when cloning `main`.
