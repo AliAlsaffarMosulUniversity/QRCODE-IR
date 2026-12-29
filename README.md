@@ -34,4 +34,4 @@ SHA-256 of the archive used: `a772b6385bf83355d3d825b92d1722f637e9698806c2b05119
 The training patches are not stored, because the code generates them from fixed seeds:
 
     python gen.py          # 24,000 patches for networks G and S
-    python gen_motion.py   # 30,000 patches for network M
+    python gen_motion.py 5000   # 30,000 patches for network M
