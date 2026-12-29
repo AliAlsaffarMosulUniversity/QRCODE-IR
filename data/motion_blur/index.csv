@@ -1,0 +1,956 @@
+file,part,motion,session,phone_model,payload
+design/free/s01_free_004.png,design,free,session_01,OnePlus Ace 6T,RID-0706|WESTERN
+design/free/s01_free_007.png,design,free,session_01,OnePlus Ace 6T,RID-0740|SUNDAY
+design/free/s01_free_008.png,design,free,session_01,OnePlus Ace 6T,RID-0663|ALONG
+design/free/s01_free_010.png,design,free,session_01,OnePlus Ace 6T,RID-0651|METHOD
+design/free/s01_free_013.png,design,free,session_01,OnePlus Ace 6T,RID-0730|SEASON
+design/free/s01_free_019.png,design,free,session_01,OnePlus Ace 6T,RID-0632|KNOWN
+design/free/s01_free_025.png,design,free,session_01,OnePlus Ace 6T,RID-0735|PRINTER
+design/free/s01_free_026.png,design,free,session_01,OnePlus Ace 6T,RID-0684|FRENCH
+design/free/s02_free_003.png,design,free,session_02,OnePlus Ace 6T,RID-0406|QUESTION
+design/free/s02_free_006.png,design,free,session_02,OnePlus Ace 6T,RID-0392|BODY
+design/free/s02_free_012.png,design,free,session_02,OnePlus Ace 6T,RID-0395|FIELD
+design/free/s02_free_018.png,design,free,session_02,OnePlus Ace 6T,RID-0434|MAKING
+design/free/s02_free_021.png,design,free,session_02,OnePlus Ace 6T,RID-0414|ISSUE
+design/free/s02_free_030.png,design,free,session_02,OnePlus Ace 6T,RID-0396|EAST
+design/free/s03_free_001.png,design,free,session_03,iQOO 7,RID-1356|ENABLE
+design/free/s03_free_008.png,design,free,session_03,iQOO 7,RID-1462|ABUSE
+design/free/s03_free_012.png,design,free,session_03,iQOO 7,RID-1455|MANAGE
+design/free/s03_free_016.png,design,free,session_03,iQOO 7,RID-1384|UPGRADE
+design/free/s03_free_019.png,design,free,session_03,iQOO 7,RID-1406|SORTED
+design/free/s03_free_020.png,design,free,session_03,iQOO 7,RID-1368|CONGRESS
+design/free/s04_free_010.png,design,free,session_04,iQOO 7,RID-1250|FACILITY
+design/free/s04_free_012.png,design,free,session_04,iQOO 7,RID-1222|APPLIED
+design/free/s04_free_013.png,design,free,session_04,iQOO 7,RID-1299|FORD
+design/free/s04_free_018.png,design,free,session_04,iQOO 7,RID-1286|COMMERCE
+design/free/s04_free_024.png,design,free,session_04,iQOO 7,RID-1309|SHOT
+design/free/s04_free_030.png,design,free,session_04,iQOO 7,RID-1345|WILD
+design/free/s05_free_003.png,design,free,session_05,HUAWEI Mate 80,RID-1075|JAPANESE
+design/free/s05_free_013.png,design,free,session_05,HUAWEI Mate 80,RID-1125|FAIR
+design/free/s05_free_019.png,design,free,session_05,HUAWEI Mate 80,RID-1129|WRONG
+design/free/s05_free_020.png,design,free,session_05,HUAWEI Mate 80,RID-1065|PACK
+design/free/s05_free_023.png,design,free,session_05,HUAWEI Mate 80,RID-1200|EMPLOYEE
+design/free/s05_free_029.png,design,free,session_05,HUAWEI Mate 80,RID-1150|POOR
+design/free/s05_free_030.png,design,free,session_05,HUAWEI Mate 80,RID-1131|DESKTOP
+design/free/s06_free_005.png,design,free,session_06,HUAWEI Mate 80,RID-0834|VIRGINIA
+design/free/s06_free_018.png,design,free,session_06,HUAWEI Mate 80,RID-0788|COMING
+design/free/s06_free_019.png,design,free,session_06,HUAWEI Mate 80,RID-0764|UNION
+design/free/s06_free_021.png,design,free,session_06,HUAWEI Mate 80,RID-0805|ENGLAND
+design/free/s06_free_023.png,design,free,session_06,HUAWEI Mate 80,RID-0768|ROBERT
+design/free/s06_free_024.png,design,free,session_06,HUAWEI Mate 80,RID-0852|CANCER
+design/free/s06_free_026.png,design,free,session_06,HUAWEI Mate 80,RID-0861|PURPOSE
+design/free/s07_free_002.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-0979|IRELAND
+design/free/s07_free_007.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-1026|GRADE
+design/free/s07_free_008.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-0999|FOOTBALL
+design/free/s07_free_015.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-0912|SHIP
+design/free/s07_free_018.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-1017|CENTURY
+design/free/s07_free_022.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-0997|OPINION
+design/free/s07_free_023.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-0959|USEFUL
+design/free/s07_free_029.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-1012|SESSION
+design/free/s07_free_030.png,design,free,session_07,HUAWEI Mate 60 Pro,RID-1049|MORNING
+design/free/s08_free_007.png,design,free,session_08,HUAWEI Mate 80,RID-0478|TRACK
+design/free/s08_free_009.png,design,free,session_08,HUAWEI Mate 80,RID-0471|ORIGINAL
+design/free/s08_free_024.png,design,free,session_08,HUAWEI Mate 80,RID-0570|EUROPE
+design/free/s08_free_025.png,design,free,session_08,HUAWEI Mate 80,RID-0481|FORMAT
+design/rotation/s01_rotation_005.png,design,rotation,session_01,OnePlus Ace 6T,RID-0703|ALTHOUGH
+design/rotation/s01_rotation_010.png,design,rotation,session_01,OnePlus Ace 6T,RID-0660|CHAT
+design/rotation/s01_rotation_015.png,design,rotation,session_01,OnePlus Ace 6T,RID-0664|AMONG
+design/rotation/s01_rotation_019.png,design,rotation,session_01,OnePlus Ace 6T,RID-0729|NEEDED
+design/rotation/s01_rotation_027.png,design,rotation,session_01,OnePlus Ace 6T,RID-0656|HARDWARE
+design/rotation/s02_rotation_001.png,design,rotation,session_02,OnePlus Ace 6T,RID-0446|BECOME
+design/rotation/s02_rotation_003.png,design,rotation,session_02,OnePlus Ace 6T,RID-0316|TABLE
+design/rotation/s02_rotation_005.png,design,rotation,session_02,OnePlus Ace 6T,RID-0372|PAYMENT
+design/rotation/s02_rotation_007.png,design,rotation,session_02,OnePlus Ace 6T,RID-0358|COMPLETE
+design/rotation/s02_rotation_009.png,design,rotation,session_02,OnePlus Ace 6T,RID-0315|GALLERY
+design/rotation/s02_rotation_011.png,design,rotation,session_02,OnePlus Ace 6T,RID-0328|SERIES
+design/rotation/s02_rotation_017.png,design,rotation,session_02,OnePlus Ace 6T,RID-0325|LIBRARY
+design/rotation/s02_rotation_018.png,design,rotation,session_02,OnePlus Ace 6T,RID-0363|WORKING
+design/rotation/s02_rotation_024.png,design,rotation,session_02,OnePlus Ace 6T,RID-0439|MAJOR
+design/rotation/s02_rotation_028.png,design,rotation,session_02,OnePlus Ace 6T,RID-0386|QUOTE
+design/rotation/s03_rotation_003.png,design,rotation,session_03,iQOO 7,RID-1399|BEGAN
+design/rotation/s03_rotation_005.png,design,rotation,session_03,iQOO 7,RID-1463|SEPARATE
+design/rotation/s03_rotation_014.png,design,rotation,session_03,iQOO 7,RID-1390|EASTERN
+design/rotation/s03_rotation_015.png,design,rotation,session_03,iQOO 7,RID-1490|RESERVE
+design/rotation/s03_rotation_022.png,design,rotation,session_03,iQOO 7,RID-1493|PLASTIC
+design/rotation/s03_rotation_025.png,design,rotation,session_03,iQOO 7,RID-1460|BIRTH
+design/rotation/s03_rotation_026.png,design,rotation,session_03,iQOO 7,RID-1421|PROTECT
+design/rotation/s03_rotation_027.png,design,rotation,session_03,iQOO 7,RID-1437|SEEM
+design/rotation/s04_rotation_001.png,design,rotation,session_04,iQOO 7,RID-1344|HEAT
+design/rotation/s04_rotation_004.png,design,rotation,session_04,iQOO 7,RID-1306|BALANCE
+design/rotation/s04_rotation_014.png,design,rotation,session_04,iQOO 7,RID-1272|NAKED
+design/rotation/s04_rotation_023.png,design,rotation,session_04,iQOO 7,RID-1254|MINISTER
+design/rotation/s04_rotation_026.png,design,rotation,session_04,iQOO 7,RID-1204|LAWS
+design/rotation/s04_rotation_027.png,design,rotation,session_04,iQOO 7,RID-1209|COLORADO
+design/rotation/s04_rotation_029.png,design,rotation,session_04,iQOO 7,RID-1218|JUSTICE
+design/rotation/s04_rotation_030.png,design,rotation,session_04,iQOO 7,RID-1240|SHEET
+design/rotation/s05_rotation_005.png,design,rotation,session_05,HUAWEI Mate 80,RID-1154|FARM
+design/rotation/s05_rotation_009.png,design,rotation,session_05,HUAWEI Mate 80,RID-1132|CLASSES
+design/rotation/s05_rotation_010.png,design,rotation,session_05,HUAWEI Mate 80,RID-1130|FINALLY
+design/rotation/s05_rotation_015.png,design,rotation,session_05,HUAWEI Mate 80,RID-1163|FUNDING
+design/rotation/s05_rotation_018.png,design,rotation,session_05,HUAWEI Mate 80,RID-1068|INTERNAL
+design/rotation/s05_rotation_019.png,design,rotation,session_05,HUAWEI Mate 80,RID-1110|OFFERED
+design/rotation/s05_rotation_025.png,design,rotation,session_05,HUAWEI Mate 80,RID-1158|SHOWING
+design/rotation/s06_rotation_002.png,design,rotation,session_06,HUAWEI Mate 80,RID-0755|MATURE
+design/rotation/s06_rotation_010.png,design,rotation,session_06,HUAWEI Mate 80,RID-0862|FEATURE
+design/rotation/s06_rotation_011.png,design,rotation,session_06,HUAWEI Mate 80,RID-0858|VOICE
+design/rotation/s06_rotation_013.png,design,rotation,session_06,HUAWEI Mate 80,RID-0809|LEAD
+design/rotation/s06_rotation_026.png,design,rotation,session_06,HUAWEI Mate 80,RID-0839|ASIAN
+design/rotation/s07_rotation_002.png,design,rotation,session_07,HUAWEI Mate 60 Pro,RID-0953|HORSE
+design/rotation/s07_rotation_003.png,design,rotation,session_07,HUAWEI Mate 60 Pro,RID-0903|IMPROVE
+design/rotation/s07_rotation_012.png,design,rotation,session_07,HUAWEI Mate 60 Pro,RID-0952|WINE
+design/rotation/s07_rotation_016.png,design,rotation,session_07,HUAWEI Mate 60 Pro,RID-1042|PROPOSED
+design/rotation/s07_rotation_022.png,design,rotation,session_07,HUAWEI Mate 60 Pro,RID-1035|NORTHERN
+design/rotation/s07_rotation_026.png,design,rotation,session_07,HUAWEI Mate 60 Pro,RID-0938|WALL
+design/rotation/s07_rotation_028.png,design,rotation,session_07,HUAWEI Mate 60 Pro,RID-0937|THUS
+design/rotation/s08_rotation_003.png,design,rotation,session_08,HUAWEI Mate 80,RID-0484|SAFETY
+design/rotation/s08_rotation_004.png,design,rotation,session_08,HUAWEI Mate 80,RID-0597|FEEL
+design/rotation/s08_rotation_006.png,design,rotation,session_08,HUAWEI Mate 80,RID-0580|FAST
+design/rotation/s08_rotation_007.png,design,rotation,session_08,HUAWEI Mate 80,RID-0573|PLUS
+design/rotation/s08_rotation_017.png,design,rotation,session_08,HUAWEI Mate 80,RID-0522|DATABASE
+design/rotation/s08_rotation_025.png,design,rotation,session_08,HUAWEI Mate 80,RID-0523|SAYS
+design/rotation/s08_rotation_027.png,design,rotation,session_08,HUAWEI Mate 80,RID-0473|CELL
+design/rotation/s08_rotation_030.png,design,rotation,session_08,HUAWEI Mate 80,RID-0540|EVER
+design/rotation/s08_rotation_031.png,design,rotation,session_08,HUAWEI Mate 80,RID-0459|LEARNING
+design/translation/s01_translation_001.png,design,translation,session_01,OnePlus Ace 6T,RID-0657|FIGURE
+design/translation/s01_translation_003.png,design,translation,session_01,OnePlus Ace 6T,RID-0711|RIVER
+design/translation/s01_translation_004.png,design,translation,session_01,OnePlus Ace 6T,RID-0639|WIRELESS
+design/translation/s01_translation_006.png,design,translation,session_01,OnePlus Ace 6T,RID-0690|STAY
+design/translation/s01_translation_010.png,design,translation,session_01,OnePlus Ace 6T,RID-0648|SONY
+design/translation/s01_translation_011.png,design,translation,session_01,OnePlus Ace 6T,RID-0653|ACTIVE
+design/translation/s01_translation_017.png,design,translation,session_01,OnePlus Ace 6T,RID-0695|MEAN
+design/translation/s01_translation_023.png,design,translation,session_01,OnePlus Ace 6T,RID-0738|ASKED
+design/translation/s02_translation_003.png,design,translation,session_02,OnePlus Ace 6T,RID-0393|YOUNG
+design/translation/s02_translation_012.png,design,translation,session_02,OnePlus Ace 6T,RID-0397|PAPER
+design/translation/s02_translation_013.png,design,translation,session_02,OnePlus Ace 6T,RID-0423|LIGHT
+design/translation/s02_translation_028.png,design,translation,session_02,OnePlus Ace 6T,RID-0311|CATEGORY
+design/translation/s02_translation_030.png,design,translation,session_02,OnePlus Ace 6T,RID-0319|JUNE
+design/translation/s03_translation_001.png,design,translation,session_03,iQOO 7,RID-1358|SOFT
+design/translation/s03_translation_002.png,design,translation,session_03,iQOO 7,RID-1396|PRIME
+design/translation/s03_translation_004.png,design,translation,session_03,iQOO 7,RID-1477|MOVED
+design/translation/s03_translation_014.png,design,translation,session_03,iQOO 7,RID-1454|AVOID
+design/translation/s03_translation_017.png,design,translation,session_03,iQOO 7,RID-1410|LABOR
+design/translation/s03_translation_019.png,design,translation,session_03,iQOO 7,RID-1489|DAMAGE
+design/translation/s04_translation_004.png,design,translation,session_04,iQOO 7,RID-1220|VEGAS
+design/translation/s04_translation_009.png,design,translation,session_04,iQOO 7,RID-1237|SELLING
+design/translation/s04_translation_010.png,design,translation,session_04,iQOO 7,RID-1231|AUCTION
+design/translation/s04_translation_012.png,design,translation,session_04,iQOO 7,RID-1232|GEAR
+design/translation/s04_translation_015.png,design,translation,session_04,iQOO 7,RID-1280|CURRENCY
+design/translation/s04_translation_017.png,design,translation,session_04,iQOO 7,RID-1275|WIND
+design/translation/s04_translation_022.png,design,translation,session_04,iQOO 7,RID-1283|PATIENT
+design/translation/s04_translation_025.png,design,translation,session_04,iQOO 7,RID-1329|SHIRT
+design/translation/s05_translation_003.png,design,translation,session_05,HUAWEI Mate 80,RID-1111|THEORY
+design/translation/s05_translation_005.png,design,translation,session_05,HUAWEI Mate 80,RID-1162|PROGRESS
+design/translation/s05_translation_007.png,design,translation,session_05,HUAWEI Mate 80,RID-1071|UNLESS
+design/translation/s05_translation_009.png,design,translation,session_05,HUAWEI Mate 80,RID-1138|JERSEY
+design/translation/s05_translation_010.png,design,translation,session_05,HUAWEI Mate 80,RID-1100|PLAYING
+design/translation/s05_translation_015.png,design,translation,session_05,HUAWEI Mate 80,RID-1188|SETTING
+design/translation/s05_translation_017.png,design,translation,session_05,HUAWEI Mate 80,RID-1113|REMOVE
+design/translation/s05_translation_018.png,design,translation,session_05,HUAWEI Mate 80,RID-1184|PARENT
+design/translation/s05_translation_019.png,design,translation,session_05,HUAWEI Mate 80,RID-1112|ENJOY
+design/translation/s05_translation_021.png,design,translation,session_05,HUAWEI Mate 80,RID-1148|TRIP
+design/translation/s05_translation_024.png,design,translation,session_05,HUAWEI Mate 80,RID-1197|MUSICAL
+design/translation/s05_translation_025.png,design,translation,session_05,HUAWEI Mate 80,RID-1078|EXCEPT
+design/translation/s05_translation_029.png,design,translation,session_05,HUAWEI Mate 80,RID-1121|MARTIN
+design/translation/s06_translation_007.png,design,translation,session_06,HUAWEI Mate 80,RID-0866|BROWN
+design/translation/s06_translation_010.png,design,translation,session_06,HUAWEI Mate 80,RID-0859|FRIENDLY
+design/translation/s06_translation_011.png,design,translation,session_06,HUAWEI Mate 80,RID-0854|TOOL
+design/translation/s06_translation_017.png,design,translation,session_06,HUAWEI Mate 80,RID-0807|BAND
+design/translation/s06_translation_019.png,design,translation,session_06,HUAWEI Mate 80,RID-0798|CLIENT
+design/translation/s06_translation_026.png,design,translation,session_06,HUAWEI Mate 80,RID-0757|ADDITION
+design/translation/s06_translation_028.png,design,translation,session_06,HUAWEI Mate 80,RID-0813|STARTING
+design/translation/s07_translation_004.png,design,translation,session_07,HUAWEI Mate 60 Pro,RID-0910|IMPACT
+design/translation/s07_translation_006.png,design,translation,session_07,HUAWEI Mate 60 Pro,RID-0950|PATIENTS
+design/translation/s07_translation_017.png,design,translation,session_07,HUAWEI Mate 60 Pro,RID-0965|CATALOG
+design/translation/s07_translation_018.png,design,translation,session_07,HUAWEI Mate 60 Pro,RID-0985|CHARGE
+design/translation/s07_translation_019.png,design,translation,session_07,HUAWEI Mate 60 Pro,RID-1008|SEEMS
+design/translation/s07_translation_022.png,design,translation,session_07,HUAWEI Mate 60 Pro,RID-1025|RING
+design/translation/s08_translation_005.png,design,translation,session_08,HUAWEI Mate 80,RID-0587|MEET
+design/translation/s08_translation_006.png,design,translation,session_08,HUAWEI Mate 80,RID-0511|MEANS
+design/translation/s08_translation_010.png,design,translation,session_08,HUAWEI Mate 80,RID-0539|UPDATE
+design/translation/s08_translation_011.png,design,translation,session_08,HUAWEI Mate 80,RID-0515|PAST
+design/translation/s08_translation_013.png,design,translation,session_08,HUAWEI Mate 80,RID-0474|COLOR
+design/translation/s08_translation_014.png,design,translation,session_08,HUAWEI Mate 80,RID-0456|LISTED
+design/translation/s08_translation_016.png,design,translation,session_08,HUAWEI Mate 80,RID-0565|MINUTES
+design/translation/s08_translation_019.png,design,translation,session_08,HUAWEI Mate 80,RID-0512|DIRECTOR
+design/translation/s08_translation_028.png,design,translation,session_08,HUAWEI Mate 80,RID-0590|LYRICS
+design/translation/s08_translation_030.png,design,translation,session_08,HUAWEI Mate 80,RID-0477|AWAY
+design/zoom/s01_zoom_009.png,design,zoom,session_01,OnePlus Ace 6T,RID-0723|SCREEN
+design/zoom/s01_zoom_013.png,design,zoom,session_01,OnePlus Ace 6T,RID-0750|SILVER
+design/zoom/s01_zoom_015.png,design,zoom,session_01,OnePlus Ace 6T,RID-0619|DOMAIN
+design/zoom/s01_zoom_019.png,design,zoom,session_01,OnePlus Ace 6T,RID-0633|HALF
+design/zoom/s01_zoom_026.png,design,zoom,session_01,OnePlus Ace 6T,RID-0604|LINUX
+design/zoom/s01_zoom_030.png,design,zoom,session_01,OnePlus Ace 6T,RID-0665|DEATH
+design/zoom/s02_zoom_001.png,design,zoom,session_02,OnePlus Ace 6T,RID-0318|HOWEVER
+design/zoom/s02_zoom_005.png,design,zoom,session_02,OnePlus Ace 6T,RID-0419|FEBRUARY
+design/zoom/s02_zoom_011.png,design,zoom,session_02,OnePlus Ace 6T,RID-0443|HAND
+design/zoom/s02_zoom_012.png,design,zoom,session_02,OnePlus Ace 6T,RID-0389|SELL
+design/zoom/s02_zoom_013.png,design,zoom,session_02,OnePlus Ace 6T,RID-0317|REGISTER
+design/zoom/s02_zoom_016.png,design,zoom,session_02,OnePlus Ace 6T,RID-0324|MODEL
+design/zoom/s02_zoom_021.png,design,zoom,session_02,OnePlus Ace 6T,RID-0344|TEST
+design/zoom/s02_zoom_030.png,design,zoom,session_02,OnePlus Ace 6T,RID-0341|YAHOO
+design/zoom/s03_zoom_002.png,design,zoom,session_03,iQOO 7,RID-1374|SAINT
+design/zoom/s03_zoom_007.png,design,zoom,session_03,iQOO 7,RID-1400|LOUIS
+design/zoom/s03_zoom_010.png,design,zoom,session_03,iQOO 7,RID-1418|GUYS
+design/zoom/s03_zoom_012.png,design,zoom,session_03,iQOO 7,RID-1435|SPIRIT
+design/zoom/s03_zoom_013.png,design,zoom,session_03,iQOO 7,RID-1353|BROUGHT
+design/zoom/s03_zoom_014.png,design,zoom,session_03,iQOO 7,RID-1419|MERCHANT
+design/zoom/s03_zoom_020.png,design,zoom,session_03,iQOO 7,RID-1466|RACING
+design/zoom/s03_zoom_022.png,design,zoom,session_03,iQOO 7,RID-1409|LOAD
+design/zoom/s04_zoom_004.png,design,zoom,session_04,iQOO 7,RID-1215|AFRICAN
+design/zoom/s04_zoom_005.png,design,zoom,session_04,iQOO 7,RID-1205|CHANGED
+design/zoom/s04_zoom_012.png,design,zoom,session_04,iQOO 7,RID-1316|WASTE
+design/zoom/s04_zoom_017.png,design,zoom,session_04,iQOO 7,RID-1289|AMATEUR
+design/zoom/s04_zoom_018.png,design,zoom,session_04,iQOO 7,RID-1290|PAIN
+design/zoom/s04_zoom_028.png,design,zoom,session_04,iQOO 7,RID-1323|EFFORT
+design/zoom/s05_zoom_011.png,design,zoom,session_05,HUAWEI Mate 80,RID-1089|BOSTON
+design/zoom/s05_zoom_015.png,design,zoom,session_05,HUAWEI Mate 80,RID-1115|MINIMUM
+design/zoom/s05_zoom_016.png,design,zoom,session_05,HUAWEI Mate 80,RID-1169|WATCHES
+design/zoom/s05_zoom_019.png,design,zoom,session_05,HUAWEI Mate 80,RID-1085|WINTER
+design/zoom/s05_zoom_020.png,design,zoom,session_05,HUAWEI Mate 80,RID-1092|MEDIUM
+design/zoom/s05_zoom_029.png,design,zoom,session_05,HUAWEI Mate 80,RID-1098|ITSELF
+design/zoom/s06_zoom_001.png,design,zoom,session_06,HUAWEI Mate 80,RID-0796|NICE
+design/zoom/s06_zoom_011.png,design,zoom,session_06,HUAWEI Mate 80,RID-0828|CONTRACT
+design/zoom/s06_zoom_013.png,design,zoom,session_06,HUAWEI Mate 80,RID-0876|SMITH
+design/zoom/s06_zoom_020.png,design,zoom,session_06,HUAWEI Mate 80,RID-0751|WISH
+design/zoom/s06_zoom_021.png,design,zoom,session_06,HUAWEI Mate 80,RID-0837|LOCATED
+design/zoom/s06_zoom_025.png,design,zoom,session_06,HUAWEI Mate 80,RID-0881|SURVEY
+design/zoom/s07_zoom_005.png,design,zoom,session_07,HUAWEI Mate 60 Pro,RID-0948|SELECTED
+design/zoom/s07_zoom_011.png,design,zoom,session_07,HUAWEI Mate 60 Pro,RID-1006|JAVA
+design/zoom/s07_zoom_012.png,design,zoom,session_07,HUAWEI Mate 60 Pro,RID-0973|STRATEGY
+design/zoom/s07_zoom_014.png,design,zoom,session_07,HUAWEI Mate 60 Pro,RID-0936|ENSURE
+design/zoom/s07_zoom_017.png,design,zoom,session_07,HUAWEI Mate 60 Pro,RID-0987|CANADIAN
+design/zoom/s07_zoom_018.png,design,zoom,session_07,HUAWEI Mate 60 Pro,RID-0924|HAIR
+design/zoom/s07_zoom_026.png,design,zoom,session_07,HUAWEI Mate 60 Pro,RID-0905|LARGER
+design/zoom/s08_zoom_002.png,design,zoom,session_08,HUAWEI Mate 80,RID-0467|WELCOME
+design/zoom/s08_zoom_004.png,design,zoom,session_08,HUAWEI Mate 80,RID-0491|UPDATED
+design/zoom/s08_zoom_007.png,design,zoom,session_08,HUAWEI Mate 80,RID-0518|FIVE
+design/zoom/s08_zoom_010.png,design,zoom,session_08,HUAWEI Mate 80,RID-0466|HEAD
+design/zoom/s08_zoom_015.png,design,zoom,session_08,HUAWEI Mate 80,RID-0505|CALLED
+design/zoom/s08_zoom_024.png,design,zoom,session_08,HUAWEI Mate 80,RID-0550|BILL
+test/free/s01_free_001.png,test,free,session_01,OnePlus Ace 6T,RID-0640|LICENSE
+test/free/s01_free_002.png,test,free,session_01,OnePlus Ace 6T,RID-0698|KING
+test/free/s01_free_003.png,test,free,session_01,OnePlus Ace 6T,RID-0606|WEIGHT
+test/free/s01_free_005.png,test,free,session_01,OnePlus Ace 6T,RID-0694|TURN
+test/free/s01_free_006.png,test,free,session_01,OnePlus Ace 6T,RID-0745|VOLUME
+test/free/s01_free_009.png,test,free,session_01,OnePlus Ace 6T,RID-0631|MICHAEL
+test/free/s01_free_011.png,test,free,session_01,OnePlus Ace 6T,RID-0679|KINGDOM
+test/free/s01_free_012.png,test,free,session_01,OnePlus Ace 6T,RID-0719|SUPPLIES
+test/free/s01_free_014.png,test,free,session_01,OnePlus Ace 6T,RID-0607|TOWN
+test/free/s01_free_015.png,test,free,session_01,OnePlus Ace 6T,RID-0616|CLEAR
+test/free/s01_free_016.png,test,free,session_01,OnePlus Ace 6T,RID-0636|SIMPLE
+test/free/s01_free_017.png,test,free,session_01,OnePlus Ace 6T,RID-0708|FORCE
+test/free/s01_free_018.png,test,free,session_01,OnePlus Ace 6T,RID-0728|BENEFITS
+test/free/s01_free_020.png,test,free,session_01,OnePlus Ace 6T,RID-0652|PURCHASE
+test/free/s01_free_021.png,test,free,session_01,OnePlus Ace 6T,RID-0662|DESIGNED
+test/free/s01_free_022.png,test,free,session_01,OnePlus Ace 6T,RID-0702|COPY
+test/free/s01_free_023.png,test,free,session_01,OnePlus Ace 6T,RID-0749|HOPE
+test/free/s01_free_024.png,test,free,session_01,OnePlus Ace 6T,RID-0615|TOYS
+test/free/s01_free_027.png,test,free,session_01,OnePlus Ace 6T,RID-0741|CASINO
+test/free/s01_free_028.png,test,free,session_01,OnePlus Ace 6T,RID-0661|ENOUGH
+test/free/s01_free_029.png,test,free,session_01,OnePlus Ace 6T,RID-0645|ANNUAL
+test/free/s02_free_001.png,test,free,session_02,OnePlus Ace 6T,RID-0360|TOPIC
+test/free/s02_free_002.png,test,free,session_02,OnePlus Ace 6T,RID-0384|SOCIAL
+test/free/s02_free_004.png,test,free,session_02,OnePlus Ace 6T,RID-0357|NEVER
+test/free/s02_free_005.png,test,free,session_02,OnePlus Ace 6T,RID-0336|COST
+test/free/s02_free_007.png,test,free,session_02,OnePlus Ace 6T,RID-0382|GIVE
+test/free/s02_free_008.png,test,free,session_02,OnePlus Ace 6T,RID-0333|PROVIDED
+test/free/s02_free_009.png,test,free,session_02,OnePlus Ace 6T,RID-0309|WINDOWS
+test/free/s02_free_010.png,test,free,session_02,OnePlus Ace 6T,RID-0407|NIGHT
+test/free/s02_free_011.png,test,free,session_02,OnePlus Ace 6T,RID-0353|PLAY
+test/free/s02_free_013.png,test,free,session_02,OnePlus Ace 6T,RID-0385|AUGUST
+test/free/s02_free_014.png,test,free,session_02,OnePlus Ace 6T,RID-0421|RESULT
+test/free/s02_free_015.png,test,free,session_02,OnePlus Ace 6T,RID-0383|MEMORY
+test/free/s02_free_016.png,test,free,session_02,OnePlus Ace 6T,RID-0425|OFFER
+test/free/s02_free_017.png,test,free,session_02,OnePlus Ace 6T,RID-0381|PROBLEM
+test/free/s02_free_019.png,test,free,session_02,OnePlus Ace 6T,RID-0388|STORY
+test/free/s02_free_020.png,test,free,session_02,OnePlus Ace 6T,RID-0380|SIDE
+test/free/s02_free_022.png,test,free,session_02,OnePlus Ace 6T,RID-0350|STAFF
+test/free/s02_free_023.png,test,free,session_02,OnePlus Ace 6T,RID-0438|MONTH
+test/free/s02_free_024.png,test,free,session_02,OnePlus Ace 6T,RID-0310|THREAD
+test/free/s02_free_025.png,test,free,session_02,OnePlus Ace 6T,RID-0335|SECOND
+test/free/s02_free_026.png,test,free,session_02,OnePlus Ace 6T,RID-0427|EASY
+test/free/s02_free_027.png,test,free,session_02,OnePlus Ace 6T,RID-0378|RECENT
+test/free/s02_free_028.png,test,free,session_02,OnePlus Ace 6T,RID-0379|PARK
+test/free/s02_free_029.png,test,free,session_02,OnePlus Ace 6T,RID-0400|EXAMPLE
+test/free/s03_free_002.png,test,free,session_03,iQOO 7,RID-1373|WAIT
+test/free/s03_free_003.png,test,free,session_03,iQOO 7,RID-1411|ADMIN
+test/free/s03_free_004.png,test,free,session_03,iQOO 7,RID-1436|MOTOROLA
+test/free/s03_free_005.png,test,free,session_03,iQOO 7,RID-1481|VIEWED
+test/free/s03_free_006.png,test,free,session_03,iQOO 7,RID-1381|PREMIUM
+test/free/s03_free_007.png,test,free,session_03,iQOO 7,RID-1420|EXPERT
+test/free/s03_free_009.png,test,free,session_03,iQOO 7,RID-1362|ALONE
+test/free/s03_free_010.png,test,free,session_03,iQOO 7,RID-1458|OREGON
+test/free/s03_free_011.png,test,free,session_03,iQOO 7,RID-1472|AVENUE
+test/free/s03_free_013.png,test,free,session_03,iQOO 7,RID-1359|LEADER
+test/free/s03_free_014.png,test,free,session_03,iQOO 7,RID-1459|ELEMENT
+test/free/s03_free_015.png,test,free,session_03,iQOO 7,RID-1423|SOLID
+test/free/s03_free_017.png,test,free,session_03,iQOO 7,RID-1484|SEQUENCE
+test/free/s03_free_018.png,test,free,session_03,iQOO 7,RID-1445|BRANCH
+test/free/s03_free_021.png,test,free,session_03,iQOO 7,RID-1468|COLUMN
+test/free/s03_free_022.png,test,free,session_03,iQOO 7,RID-1429|CAMPAIGN
+test/free/s03_free_023.png,test,free,session_03,iQOO 7,RID-1387|STREAM
+test/free/s03_free_024.png,test,free,session_03,iQOO 7,RID-1487|SORRY
+test/free/s03_free_025.png,test,free,session_03,iQOO 7,RID-1450|TALKING
+test/free/s03_free_026.png,test,free,session_03,iQOO 7,RID-1431|GUITAR
+test/free/s03_free_027.png,test,free,session_03,iQOO 7,RID-1451|GAVE
+test/free/s03_free_028.png,test,free,session_03,iQOO 7,RID-1412|NURSING
+test/free/s03_free_029.png,test,free,session_03,iQOO 7,RID-1392|ENTRIES
+test/free/s04_free_001.png,test,free,session_04,iQOO 7,RID-1336|JOHNSON
+test/free/s04_free_002.png,test,free,session_04,iQOO 7,RID-1219|CONNECT
+test/free/s04_free_003.png,test,free,session_04,iQOO 7,RID-1212|BIBLE
+test/free/s04_free_004.png,test,free,session_04,iQOO 7,RID-1208|ROYAL
+test/free/s04_free_005.png,test,free,session_04,iQOO 7,RID-1203|DETAIL
+test/free/s04_free_006.png,test,free,session_04,iQOO 7,RID-1230|ARMY
+test/free/s04_free_007.png,test,free,session_04,iQOO 7,RID-1234|CORRECT
+test/free/s04_free_008.png,test,free,session_04,iQOO 7,RID-1255|MOTION
+test/free/s04_free_009.png,test,free,session_04,iQOO 7,RID-1247|JUMP
+test/free/s04_free_011.png,test,free,session_04,iQOO 7,RID-1223|WEEKLY
+test/free/s04_free_014.png,test,free,session_04,iQOO 7,RID-1278|HIGHLY
+test/free/s04_free_015.png,test,free,session_04,iQOO 7,RID-1293|COFFEE
+test/free/s04_free_016.png,test,free,session_04,iQOO 7,RID-1271|ACCEPT
+test/free/s04_free_017.png,test,free,session_04,iQOO 7,RID-1270|DISCUSS
+test/free/s04_free_019.png,test,free,session_04,iQOO 7,RID-1268|ENDING
+test/free/s04_free_020.png,test,free,session_04,iQOO 7,RID-1262|COVERAGE
+test/free/s04_free_021.png,test,free,session_04,iQOO 7,RID-1337|QUICKLY
+test/free/s04_free_022.png,test,free,session_04,iQOO 7,RID-1319|OPTIONAL
+test/free/s04_free_023.png,test,free,session_04,iQOO 7,RID-1314|CANON
+test/free/s04_free_025.png,test,free,session_04,iQOO 7,RID-1311|LABEL
+test/free/s04_free_026.png,test,free,session_04,iQOO 7,RID-1326|MOTOR
+test/free/s04_free_027.png,test,free,session_04,iQOO 7,RID-1308|REPLIES
+test/free/s04_free_028.png,test,free,session_04,iQOO 7,RID-1322|FISHING
+test/free/s04_free_029.png,test,free,session_04,iQOO 7,RID-1349|CHEMICAL
+test/free/s05_free_001.png,test,free,session_05,HUAWEI Mate 80,RID-1109|APPLE
+test/free/s05_free_002.png,test,free,session_05,HUAWEI Mate 80,RID-1076|APPROVED
+test/free/s05_free_004.png,test,free,session_05,HUAWEI Mate 80,RID-1159|CREATIVE
+test/free/s05_free_005.png,test,free,session_05,HUAWEI Mate 80,RID-1160|COAST
+test/free/s05_free_006.png,test,free,session_05,HUAWEI Mate 80,RID-1155|GEORGIA
+test/free/s05_free_007.png,test,free,session_05,HUAWEI Mate 80,RID-1167|FICTION
+test/free/s05_free_008.png,test,free,session_05,HUAWEI Mate 80,RID-1189|SCALE
+test/free/s05_free_009.png,test,free,session_05,HUAWEI Mate 80,RID-1051|PROTEIN
+test/free/s05_free_010.png,test,free,session_05,HUAWEI Mate 80,RID-1195|CRITICAL
+test/free/s05_free_011.png,test,free,session_05,HUAWEI Mate 80,RID-1118|VARIETY
+test/free/s05_free_012.png,test,free,session_05,HUAWEI Mate 80,RID-1122|MANUAL
+test/free/s05_free_014.png,test,free,session_05,HUAWEI Mate 80,RID-1192|HIGHEST
+test/free/s05_free_015.png,test,free,session_05,HUAWEI Mate 80,RID-1114|SURFACE
+test/free/s05_free_016.png,test,free,session_05,HUAWEI Mate 80,RID-1193|HELPFUL
+test/free/s05_free_017.png,test,free,session_05,HUAWEI Mate 80,RID-1072|RICHARD
+test/free/s05_free_018.png,test,free,session_05,HUAWEI Mate 80,RID-1066|STAGE
+test/free/s05_free_021.png,test,free,session_05,HUAWEI Mate 80,RID-1152|EYES
+test/free/s05_free_022.png,test,free,session_05,HUAWEI Mate 80,RID-1104|DEVICE
+test/free/s05_free_024.png,test,free,session_05,HUAWEI Mate 80,RID-1161|BENEFIT
+test/free/s05_free_025.png,test,free,session_05,HUAWEI Mate 80,RID-1124|REPAIR
+test/free/s05_free_026.png,test,free,session_05,HUAWEI Mate 80,RID-1095|SETS
+test/free/s05_free_027.png,test,free,session_05,HUAWEI Mate 80,RID-1090|DEBT
+test/free/s05_free_028.png,test,free,session_05,HUAWEI Mate 80,RID-1198|ANGELES
+test/free/s06_free_001.png,test,free,session_06,HUAWEI Mate 80,RID-0756|RATHER
+test/free/s06_free_002.png,test,free,session_06,HUAWEI Mate 80,RID-0785|CABLE
+test/free/s06_free_003.png,test,free,session_06,HUAWEI Mate 80,RID-0864|EVERYONE
+test/free/s06_free_004.png,test,free,session_06,HUAWEI Mate 80,RID-0783|MIDDLE
+test/free/s06_free_006.png,test,free,session_06,HUAWEI Mate 80,RID-0802|SENT
+test/free/s06_free_007.png,test,free,session_06,HUAWEI Mate 80,RID-0812|WENT
+test/free/s06_free_008.png,test,free,session_06,HUAWEI Mate 80,RID-0865|APPROACH
+test/free/s06_free_009.png,test,free,session_06,HUAWEI Mate 80,RID-0763|RUNNING
+test/free/s06_free_010.png,test,free,session_06,HUAWEI Mate 80,RID-0814|THURSDAY
+test/free/s06_free_011.png,test,free,session_06,HUAWEI Mate 80,RID-0842|SONG
+test/free/s06_free_012.png,test,free,session_06,HUAWEI Mate 80,RID-0789|TUESDAY
+test/free/s06_free_013.png,test,free,session_06,HUAWEI Mate 80,RID-0849|FEMALE
+test/free/s06_free_014.png,test,free,session_06,HUAWEI Mate 80,RID-0869|MAPS
+test/free/s06_free_015.png,test,free,session_06,HUAWEI Mate 80,RID-0845|LATE
+test/free/s06_free_016.png,test,free,session_06,HUAWEI Mate 80,RID-0770|HOUR
+test/free/s06_free_017.png,test,free,session_06,HUAWEI Mate 80,RID-0860|SCHEDULE
+test/free/s06_free_020.png,test,free,session_06,HUAWEI Mate 80,RID-0829|BUTTON
+test/free/s06_free_022.png,test,free,session_06,HUAWEI Mate 80,RID-0820|CHANNEL
+test/free/s06_free_025.png,test,free,session_06,HUAWEI Mate 80,RID-0825|SUMMER
+test/free/s06_free_027.png,test,free,session_06,HUAWEI Mate 80,RID-0816|AIRPORT
+test/free/s06_free_028.png,test,free,session_06,HUAWEI Mate 80,RID-0765|JEWELRY
+test/free/s06_free_029.png,test,free,session_06,HUAWEI Mate 80,RID-0819|OUTSIDE
+test/free/s06_free_030.png,test,free,session_06,HUAWEI Mate 80,RID-0887|MEXICO
+test/free/s07_free_001.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-1047|OUTDOOR
+test/free/s07_free_003.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0909|PARENTS
+test/free/s07_free_004.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-1041|MATCH
+test/free/s07_free_005.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-1032|VEHICLE
+test/free/s07_free_006.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0966|SEARCHES
+test/free/s07_free_009.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0901|BUILT
+test/free/s07_free_010.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-1034|CONSIDER
+test/free/s07_free_011.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0918|HOSPITAL
+test/free/s07_free_012.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0925|PERFECT
+test/free/s07_free_013.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0908|NOKIA
+test/free/s07_free_014.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0962|RULE
+test/free/s07_free_016.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0945|MAXIMUM
+test/free/s07_free_017.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0964|BRING
+test/free/s07_free_019.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0926|CLASSIC
+test/free/s07_free_020.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0934|TREE
+test/free/s07_free_021.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-1037|PANEL
+test/free/s07_free_024.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0978|SENIOR
+test/free/s07_free_025.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0927|BASIS
+test/free/s07_free_026.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0904|HALL
+test/free/s07_free_027.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0944|SUCCESS
+test/free/s07_free_028.png,test,free,session_07,HUAWEI Mate 60 Pro,RID-0946|EXISTING
+test/free/s08_free_001.png,test,free,session_08,HUAWEI Mate 80,RID-0583|UNIT
+test/free/s08_free_002.png,test,free,session_08,HUAWEI Mate 80,RID-0455|MILLION
+test/free/s08_free_003.png,test,free,session_08,HUAWEI Mate 80,RID-0486|TRADE
+test/free/s08_free_004.png,test,free,session_08,HUAWEI Mate 80,RID-0487|EDITION
+test/free/s08_free_005.png,test,free,session_08,HUAWEI Mate 80,RID-0578|TOGETHER
+test/free/s08_free_006.png,test,free,session_08,HUAWEI Mate 80,RID-0538|FRONT
+test/free/s08_free_008.png,test,free,session_08,HUAWEI Mate 80,RID-0571|READING
+test/free/s08_free_010.png,test,free,session_08,HUAWEI Mate 80,RID-0507|ARTS
+test/free/s08_free_011.png,test,free,session_08,HUAWEI Mate 80,RID-0599|BANK
+test/free/s08_free_012.png,test,free,session_08,HUAWEI Mate 80,RID-0454|ADDED
+test/free/s08_free_013.png,test,free,session_08,HUAWEI Mate 80,RID-0554|HOSTING
+test/free/s08_free_014.png,test,free,session_08,HUAWEI Mate 80,RID-0496|GREEN
+test/free/s08_free_015.png,test,free,session_08,HUAWEI Mate 80,RID-0516|NATURAL
+test/free/s08_free_016.png,test,free,session_08,HUAWEI Mate 80,RID-0502|SEVERAL
+test/free/s08_free_017.png,test,free,session_08,HUAWEI Mate 80,RID-0576|USUALLY
+test/free/s08_free_018.png,test,free,session_08,HUAWEI Mate 80,RID-0452|SIMILAR
+test/free/s08_free_019.png,test,free,session_08,HUAWEI Mate 80,RID-0552|TALK
+test/free/s08_free_020.png,test,free,session_08,HUAWEI Mate 80,RID-0468|CENTRAL
+test/free/s08_free_021.png,test,free,session_08,HUAWEI Mate 80,RID-0508|DISPLAY
+test/free/s08_free_022.png,test,free,session_08,HUAWEI Mate 80,RID-0470|RADIO
+test/free/s08_free_023.png,test,free,session_08,HUAWEI Mate 80,RID-0584|GETTING
+test/free/s08_free_026.png,test,free,session_08,HUAWEI Mate 80,RID-0561|CHEAP
+test/free/s08_free_027.png,test,free,session_08,HUAWEI Mate 80,RID-0504|LIVING
+test/free/s08_free_028.png,test,free,session_08,HUAWEI Mate 80,RID-0557|ADULT
+test/rotation/s01_rotation_001.png,test,rotation,session_01,OnePlus Ace 6T,RID-0611|MAGAZINE
+test/rotation/s01_rotation_002.png,test,rotation,session_01,OnePlus Ace 6T,RID-0739|MIND
+test/rotation/s01_rotation_003.png,test,rotation,session_01,OnePlus Ace 6T,RID-0617|GOLF
+test/rotation/s01_rotation_004.png,test,rotation,session_01,OnePlus Ace 6T,RID-0691|NATURE
+test/rotation/s01_rotation_006.png,test,rotation,session_01,OnePlus Ace 6T,RID-0603|VARIOUS
+test/rotation/s01_rotation_007.png,test,rotation,session_01,OnePlus Ace 6T,RID-0674|EFFECTS
+test/rotation/s01_rotation_008.png,test,rotation,session_01,OnePlus Ace 6T,RID-0726|CONTINUE
+test/rotation/s01_rotation_009.png,test,rotation,session_01,OnePlus Ace 6T,RID-0626|MANAGER
+test/rotation/s01_rotation_011.png,test,rotation,session_01,OnePlus Ace 6T,RID-0678|INCREASE
+test/rotation/s01_rotation_012.png,test,rotation,session_01,OnePlus Ace 6T,RID-0685|STORAGE
+test/rotation/s01_rotation_013.png,test,rotation,session_01,OnePlus Ace 6T,RID-0701|ACTIVITY
+test/rotation/s01_rotation_014.png,test,rotation,session_01,OnePlus Ace 6T,RID-0601|THANKS
+test/rotation/s01_rotation_016.png,test,rotation,session_01,OnePlus Ace 6T,RID-0715|PORT
+test/rotation/s01_rotation_017.png,test,rotation,session_01,OnePlus Ace 6T,RID-0635|FLORIDA
+test/rotation/s01_rotation_018.png,test,rotation,session_01,OnePlus Ace 6T,RID-0705|PICS
+test/rotation/s01_rotation_020.png,test,rotation,session_01,OnePlus Ace 6T,RID-0722|BUILD
+test/rotation/s01_rotation_021.png,test,rotation,session_01,OnePlus Ace 6T,RID-0682|THOUGHT
+test/rotation/s01_rotation_022.png,test,rotation,session_01,OnePlus Ace 6T,RID-0692|AFRICA
+test/rotation/s01_rotation_023.png,test,rotation,session_01,OnePlus Ace 6T,RID-0612|ERROR
+test/rotation/s01_rotation_024.png,test,rotation,session_01,OnePlus Ace 6T,RID-0613|CAMERA
+test/rotation/s01_rotation_025.png,test,rotation,session_01,OnePlus Ace 6T,RID-0668|HTML
+test/rotation/s01_rotation_026.png,test,rotation,session_01,OnePlus Ace 6T,RID-0710|OVERALL
+test/rotation/s01_rotation_028.png,test,rotation,session_01,OnePlus Ace 6T,RID-0747|ANYONE
+test/rotation/s01_rotation_029.png,test,rotation,session_01,OnePlus Ace 6T,RID-0699|MONDAY
+test/rotation/s01_rotation_030.png,test,rotation,session_01,OnePlus Ace 6T,RID-0627|INDIA
+test/rotation/s02_rotation_002.png,test,rotation,session_02,OnePlus Ace 6T,RID-0409|TEXAS
+test/rotation/s02_rotation_004.png,test,rotation,session_02,OnePlus Ace 6T,RID-0338|MARCH
+test/rotation/s02_rotation_006.png,test,rotation,session_02,OnePlus Ace 6T,RID-0359|STREET
+test/rotation/s02_rotation_008.png,test,rotation,session_02,OnePlus Ace 6T,RID-0431|ANALYSIS
+test/rotation/s02_rotation_010.png,test,rotation,session_02,OnePlus Ace 6T,RID-0340|JULY
+test/rotation/s02_rotation_012.png,test,rotation,session_02,OnePlus Ace 6T,RID-0394|AMERICA
+test/rotation/s02_rotation_013.png,test,rotation,session_02,OnePlus Ace 6T,RID-0374|STUDENT
+test/rotation/s02_rotation_014.png,test,rotation,session_02,OnePlus Ace 6T,RID-0352|AGAIN
+test/rotation/s02_rotation_015.png,test,rotation,session_02,OnePlus Ace 6T,RID-0334|REQUIRED
+test/rotation/s02_rotation_016.png,test,rotation,session_02,OnePlus Ace 6T,RID-0361|COMMENT
+test/rotation/s02_rotation_019.png,test,rotation,session_02,OnePlus Ace 6T,RID-0401|GIRLS
+test/rotation/s02_rotation_020.png,test,rotation,session_02,OnePlus Ace 6T,RID-0417|SELLER
+test/rotation/s02_rotation_021.png,test,rotation,session_02,OnePlus Ace 6T,RID-0365|STANDARD
+test/rotation/s02_rotation_022.png,test,rotation,session_02,OnePlus Ace 6T,RID-0413|BROWSE
+test/rotation/s02_rotation_023.png,test,rotation,session_02,OnePlus Ace 6T,RID-0347|SERVER
+test/rotation/s02_rotation_025.png,test,rotation,session_02,OnePlus Ace 6T,RID-0313|LIVE
+test/rotation/s02_rotation_026.png,test,rotation,session_02,OnePlus Ace 6T,RID-0362|THINGS
+test/rotation/s02_rotation_027.png,test,rotation,session_02,OnePlus Ace 6T,RID-0398|SINGLE
+test/rotation/s02_rotation_029.png,test,rotation,session_02,OnePlus Ace 6T,RID-0364|AGAINST
+test/rotation/s02_rotation_030.png,test,rotation,session_02,OnePlus Ace 6T,RID-0308|WEEK
+test/rotation/s03_rotation_001.png,test,rotation,session_03,iQOO 7,RID-1355|HIMSELF
+test/rotation/s03_rotation_002.png,test,rotation,session_03,iQOO 7,RID-1352|REDUCE
+test/rotation/s03_rotation_004.png,test,rotation,session_03,iQOO 7,RID-1363|JONES
+test/rotation/s03_rotation_006.png,test,rotation,session_03,iQOO 7,RID-1424|BECAME
+test/rotation/s03_rotation_007.png,test,rotation,session_03,iQOO 7,RID-1385|FACTOR
+test/rotation/s03_rotation_008.png,test,rotation,session_03,iQOO 7,RID-1485|INCH
+test/rotation/s03_rotation_009.png,test,rotation,session_03,iQOO 7,RID-1446|SERVE
+test/rotation/s03_rotation_010.png,test,rotation,session_03,iQOO 7,RID-1408|PLATFORM
+test/rotation/s03_rotation_011.png,test,rotation,session_03,iQOO 7,RID-1369|USERNAME
+test/rotation/s03_rotation_012.png,test,rotation,session_03,iQOO 7,RID-1469|FAITH
+test/rotation/s03_rotation_013.png,test,rotation,session_03,iQOO 7,RID-1427|THEME
+test/rotation/s03_rotation_016.png,test,rotation,session_03,iQOO 7,RID-1496|PLACED
+test/rotation/s03_rotation_017.png,test,rotation,session_03,iQOO 7,RID-1453|LATIN
+test/rotation/s03_rotation_018.png,test,rotation,session_03,iQOO 7,RID-1413|DEFENSE
+test/rotation/s03_rotation_019.png,test,rotation,session_03,iQOO 7,RID-1395|SERIOUS
+test/rotation/s03_rotation_020.png,test,rotation,session_03,iQOO 7,RID-1434|SAYING
+test/rotation/s03_rotation_021.png,test,rotation,session_03,iQOO 7,RID-1378|ARGUMENT
+test/rotation/s03_rotation_023.png,test,rotation,session_03,iQOO 7,RID-1500|WEEKEND
+test/rotation/s03_rotation_024.png,test,rotation,session_03,iQOO 7,RID-1360|DIAMOND
+test/rotation/s03_rotation_028.png,test,rotation,session_03,iQOO 7,RID-1377|FREEDOM
+test/rotation/s03_rotation_029.png,test,rotation,session_03,iQOO 7,RID-1416|COVERED
+test/rotation/s03_rotation_030.png,test,rotation,session_03,iQOO 7,RID-1371|PRODUCED
+test/rotation/s04_rotation_002.png,test,rotation,session_04,iQOO 7,RID-1350|DOCTOR
+test/rotation/s04_rotation_003.png,test,rotation,session_04,iQOO 7,RID-1303|CLOSED
+test/rotation/s04_rotation_005.png,test,rotation,session_04,iQOO 7,RID-1325|FANTASY
+test/rotation/s04_rotation_006.png,test,rotation,session_04,iQOO 7,RID-1331|FOOT
+test/rotation/s04_rotation_007.png,test,rotation,session_04,iQOO 7,RID-1315|LEAGUE
+test/rotation/s04_rotation_008.png,test,rotation,session_04,iQOO 7,RID-1339|RELIGION
+test/rotation/s04_rotation_009.png,test,rotation,session_04,iQOO 7,RID-1333|CRIME
+test/rotation/s04_rotation_010.png,test,rotation,session_04,iQOO 7,RID-1281|LEATHER
+test/rotation/s04_rotation_011.png,test,rotation,session_04,iQOO 7,RID-1284|ACTUAL
+test/rotation/s04_rotation_012.png,test,rotation,session_04,iQOO 7,RID-1288|VILLAGE
+test/rotation/s04_rotation_013.png,test,rotation,session_04,iQOO 7,RID-1285|STONE
+test/rotation/s04_rotation_015.png,test,rotation,session_04,iQOO 7,RID-1296|STEVE
+test/rotation/s04_rotation_016.png,test,rotation,session_04,iQOO 7,RID-1274|SOLD
+test/rotation/s04_rotation_017.png,test,rotation,session_04,iQOO 7,RID-1300|POSTER
+test/rotation/s04_rotation_018.png,test,rotation,session_04,iQOO 7,RID-1279|APPEAR
+test/rotation/s04_rotation_019.png,test,rotation,session_04,iQOO 7,RID-1244|ILLINOIS
+test/rotation/s04_rotation_020.png,test,rotation,session_04,iQOO 7,RID-1243|OLDER
+test/rotation/s04_rotation_021.png,test,rotation,session_04,iQOO 7,RID-1249|RESORT
+test/rotation/s04_rotation_022.png,test,rotation,session_04,iQOO 7,RID-1256|FASHION
+test/rotation/s04_rotation_024.png,test,rotation,session_04,iQOO 7,RID-1248|MODULE
+test/rotation/s04_rotation_025.png,test,rotation,session_04,iQOO 7,RID-1259|TRADING
+test/rotation/s04_rotation_028.png,test,rotation,session_04,iQOO 7,RID-1213|RUSSIAN
+test/rotation/s05_rotation_001.png,test,rotation,session_05,HUAWEI Mate 80,RID-1108|EXTERNAL
+test/rotation/s05_rotation_002.png,test,rotation,session_05,HUAWEI Mate 80,RID-1086|BATTERY
+test/rotation/s05_rotation_003.png,test,rotation,session_05,HUAWEI Mate 80,RID-1101|STUDIO
+test/rotation/s05_rotation_004.png,test,rotation,session_05,HUAWEI Mate 80,RID-1196|FRAME
+test/rotation/s05_rotation_006.png,test,rotation,session_05,HUAWEI Mate 80,RID-1191|ECONOMY
+test/rotation/s05_rotation_007.png,test,rotation,session_05,HUAWEI Mate 80,RID-1190|STAND
+test/rotation/s05_rotation_008.png,test,rotation,session_05,HUAWEI Mate 80,RID-1181|FLAT
+test/rotation/s05_rotation_011.png,test,rotation,session_05,HUAWEI Mate 80,RID-1053|REPORTED
+test/rotation/s05_rotation_012.png,test,rotation,session_05,HUAWEI Mate 80,RID-1055|MINI
+test/rotation/s05_rotation_013.png,test,rotation,session_05,HUAWEI Mate 80,RID-1182|FLOW
+test/rotation/s05_rotation_014.png,test,rotation,session_05,HUAWEI Mate 80,RID-1151|TEACHER
+test/rotation/s05_rotation_016.png,test,rotation,session_05,HUAWEI Mate 80,RID-1080|MOVING
+test/rotation/s05_rotation_017.png,test,rotation,session_05,HUAWEI Mate 80,RID-1084|YOURSELF
+test/rotation/s05_rotation_020.png,test,rotation,session_05,HUAWEI Mate 80,RID-1096|DANCE
+test/rotation/s05_rotation_021.png,test,rotation,session_05,HUAWEI Mate 80,RID-1144|DEAD
+test/rotation/s05_rotation_022.png,test,rotation,session_05,HUAWEI Mate 80,RID-1097|WOOD
+test/rotation/s05_rotation_023.png,test,rotation,session_05,HUAWEI Mate 80,RID-1052|PLANT
+test/rotation/s05_rotation_024.png,test,rotation,session_05,HUAWEI Mate 80,RID-1094|BREAK
+test/rotation/s05_rotation_026.png,test,rotation,session_05,HUAWEI Mate 80,RID-1064|MODIFIED
+test/rotation/s05_rotation_027.png,test,rotation,session_05,HUAWEI Mate 80,RID-1060|PARTIES
+test/rotation/s05_rotation_028.png,test,rotation,session_05,HUAWEI Mate 80,RID-1168|HEAR
+test/rotation/s05_rotation_029.png,test,rotation,session_05,HUAWEI Mate 80,RID-1142|OFFICER
+test/rotation/s05_rotation_030.png,test,rotation,session_05,HUAWEI Mate 80,RID-1128|FIXED
+test/rotation/s06_rotation_001.png,test,rotation,session_06,HUAWEI Mate 80,RID-0804|SATURDAY
+test/rotation/s06_rotation_003.png,test,rotation,session_06,HUAWEI Mate 80,RID-0886|ANIMAL
+test/rotation/s06_rotation_004.png,test,rotation,session_06,HUAWEI Mate 80,RID-0752|INSIDE
+test/rotation/s06_rotation_005.png,test,rotation,session_06,HUAWEI Mate 80,RID-0773|ADVICE
+test/rotation/s06_rotation_006.png,test,rotation,session_06,HUAWEI Mate 80,RID-0797|SCORE
+test/rotation/s06_rotation_007.png,test,rotation,session_06,HUAWEI Mate 80,RID-0777|RENTAL
+test/rotation/s06_rotation_008.png,test,rotation,session_06,HUAWEI Mate 80,RID-0781|WOMAN
+test/rotation/s06_rotation_009.png,test,rotation,session_06,HUAWEI Mate 80,RID-0853|REASON
+test/rotation/s06_rotation_012.png,test,rotation,session_06,HUAWEI Mate 80,RID-0832|MATTER
+test/rotation/s06_rotation_014.png,test,rotation,session_06,HUAWEI Mate 80,RID-0792|MACHINE
+test/rotation/s06_rotation_015.png,test,rotation,session_06,HUAWEI Mate 80,RID-0795|ACTUALLY
+test/rotation/s06_rotation_016.png,test,rotation,session_06,HUAWEI Mate 80,RID-0826|ALLOW
+test/rotation/s06_rotation_017.png,test,rotation,session_06,HUAWEI Mate 80,RID-0888|REGULAR
+test/rotation/s06_rotation_018.png,test,rotation,session_06,HUAWEI Mate 80,RID-0893|ROUND
+test/rotation/s06_rotation_019.png,test,rotation,session_06,HUAWEI Mate 80,RID-0872|HOLD
+test/rotation/s06_rotation_020.png,test,rotation,session_06,HUAWEI Mate 80,RID-0867|PHYSICAL
+test/rotation/s06_rotation_021.png,test,rotation,session_06,HUAWEI Mate 80,RID-0794|LENGTH
+test/rotation/s06_rotation_022.png,test,rotation,session_06,HUAWEI Mate 80,RID-0776|MILITARY
+test/rotation/s06_rotation_023.png,test,rotation,session_06,HUAWEI Mate 80,RID-0856|SPRING
+test/rotation/s06_rotation_024.png,test,rotation,session_06,HUAWEI Mate 80,RID-0767|CLOTHING
+test/rotation/s06_rotation_025.png,test,rotation,session_06,HUAWEI Mate 80,RID-0843|CNET
+test/rotation/s06_rotation_027.png,test,rotation,session_06,HUAWEI Mate 80,RID-0799|CAPITAL
+test/rotation/s06_rotation_028.png,test,rotation,session_06,HUAWEI Mate 80,RID-0779|BRITISH
+test/rotation/s06_rotation_029.png,test,rotation,session_06,HUAWEI Mate 80,RID-0759|SUPPLY
+test/rotation/s06_rotation_030.png,test,rotation,session_06,HUAWEI Mate 80,RID-0877|WANTED
+test/rotation/s07_rotation_001.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-1036|BEHIND
+test/rotation/s07_rotation_004.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0916|PAID
+test/rotation/s07_rotation_005.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0939|INVOLVED
+test/rotation/s07_rotation_006.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0996|CHINESE
+test/rotation/s07_rotation_007.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0914|STRONG
+test/rotation/s07_rotation_008.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0981|DOOR
+test/rotation/s07_rotation_009.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-1050|REST
+test/rotation/s07_rotation_010.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0982|GRAND
+test/rotation/s07_rotation_011.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0932|AWARD
+test/rotation/s07_rotation_013.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0911|TRANSFER
+test/rotation/s07_rotation_014.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0972|INPUT
+test/rotation/s07_rotation_015.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0961|WAYS
+test/rotation/s07_rotation_017.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-1039|GERMAN
+test/rotation/s07_rotation_018.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-1007|GUEST
+test/rotation/s07_rotation_019.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0994|POSITIVE
+test/rotation/s07_rotation_020.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0954|VOTE
+test/rotation/s07_rotation_021.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0921|OVERVIEW
+test/rotation/s07_rotation_023.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0974|FEET
+test/rotation/s07_rotation_024.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0929|CITIES
+test/rotation/s07_rotation_025.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0928|COMMAND
+test/rotation/s07_rotation_027.png,test,rotation,session_07,HUAWEI Mate 60 Pro,RID-0947|QUITE
+test/rotation/s08_rotation_001.png,test,rotation,session_08,HUAWEI Mate 80,RID-0521|PLANNING
+test/rotation/s08_rotation_002.png,test,rotation,session_08,HUAWEI Mate 80,RID-0581|FUNCTION
+test/rotation/s08_rotation_005.png,test,rotation,session_08,HUAWEI Mate 80,RID-0500|DRIVE
+test/rotation/s08_rotation_008.png,test,rotation,session_08,HUAWEI Mate 80,RID-0530|FRANCE
+test/rotation/s08_rotation_009.png,test,rotation,session_08,HUAWEI Mate 80,RID-0529|WINDOW
+test/rotation/s08_rotation_010.png,test,rotation,session_08,HUAWEI Mate 80,RID-0453|GARDEN
+test/rotation/s08_rotation_011.png,test,rotation,session_08,HUAWEI Mate 80,RID-0588|ECONOMIC
+test/rotation/s08_rotation_012.png,test,rotation,session_08,HUAWEI Mate 80,RID-0488|CARS
+test/rotation/s08_rotation_013.png,test,rotation,session_08,HUAWEI Mate 80,RID-0485|SURE
+test/rotation/s08_rotation_014.png,test,rotation,session_08,HUAWEI Mate 80,RID-0553|FEDERAL
+test/rotation/s08_rotation_015.png,test,rotation,session_08,HUAWEI Mate 80,RID-0592|SUBMIT
+test/rotation/s08_rotation_016.png,test,rotation,session_08,HUAWEI Mate 80,RID-0492|ABLE
+test/rotation/s08_rotation_018.png,test,rotation,session_08,HUAWEI Mate 80,RID-0525|WEATHER
+test/rotation/s08_rotation_019.png,test,rotation,session_08,HUAWEI Mate 80,RID-0585|GLOBAL
+test/rotation/s08_rotation_020.png,test,rotation,session_08,HUAWEI Mate 80,RID-0594|AMOUNT
+test/rotation/s08_rotation_021.png,test,rotation,session_08,HUAWEI Mate 80,RID-0514|BEACH
+test/rotation/s08_rotation_022.png,test,rotation,session_08,HUAWEI Mate 80,RID-0555|RULES
+test/rotation/s08_rotation_023.png,test,rotation,session_08,HUAWEI Mate 80,RID-0495|ALREADY
+test/rotation/s08_rotation_024.png,test,rotation,session_08,HUAWEI Mate 80,RID-0519|UPON
+test/rotation/s08_rotation_026.png,test,rotation,session_08,HUAWEI Mate 80,RID-0563|FINANCE
+test/rotation/s08_rotation_028.png,test,rotation,session_08,HUAWEI Mate 80,RID-0567|MARK
+test/rotation/s08_rotation_029.png,test,rotation,session_08,HUAWEI Mate 80,RID-0513|DAILY
+test/translation/s01_translation_002.png,test,translation,session_01,OnePlus Ace 6T,RID-0737|EFFECT
+test/translation/s01_translation_005.png,test,translation,session_01,OnePlus Ace 6T,RID-0610|CHOOSE
+test/translation/s01_translation_007.png,test,translation,session_01,OnePlus Ace 6T,RID-0687|DOING
+test/translation/s01_translation_008.png,test,translation,session_01,OnePlus Ace 6T,RID-0727|ACROSS
+test/translation/s01_translation_009.png,test,translation,session_01,OnePlus Ace 6T,RID-0676|REMEMBER
+test/translation/s01_translation_012.png,test,translation,session_01,OnePlus Ace 6T,RID-0713|SEEN
+test/translation/s01_translation_013.png,test,translation,session_01,OnePlus Ace 6T,RID-0712|PACKAGE
+test/translation/s01_translation_014.png,test,translation,session_01,OnePlus Ace 6T,RID-0622|CHAPTER
+test/translation/s01_translation_015.png,test,translation,session_01,OnePlus Ace 6T,RID-0629|TAKEN
+test/translation/s01_translation_016.png,test,translation,session_01,OnePlus Ace 6T,RID-0669|LOSS
+test/translation/s01_translation_018.png,test,translation,session_01,OnePlus Ace 6T,RID-0624|WIDE
+test/translation/s01_translation_019.png,test,translation,session_01,OnePlus Ace 6T,RID-0724|EXCHANGE
+test/translation/s01_translation_020.png,test,translation,session_01,OnePlus Ace 6T,RID-0641|PAUL
+test/translation/s01_translation_021.png,test,translation,session_01,OnePlus Ace 6T,RID-0605|JAMES
+test/translation/s01_translation_022.png,test,translation,session_01,OnePlus Ace 6T,RID-0638|NONE
+test/translation/s01_translation_024.png,test,translation,session_01,OnePlus Ace 6T,RID-0680|BASE
+test/translation/s01_translation_025.png,test,translation,session_01,OnePlus Ace 6T,RID-0686|JAPAN
+test/translation/s01_translation_026.png,test,translation,session_01,OnePlus Ace 6T,RID-0634|STEP
+test/translation/s01_translation_027.png,test,translation,session_01,OnePlus Ace 6T,RID-0734|ANYTHING
+test/translation/s01_translation_028.png,test,translation,session_01,OnePlus Ace 6T,RID-0716|ALBUM
+test/translation/s01_translation_029.png,test,translation,session_01,OnePlus Ace 6T,RID-0643|LAKE
+test/translation/s01_translation_030.png,test,translation,session_01,OnePlus Ace 6T,RID-0744|MENU
+test/translation/s02_translation_001.png,test,translation,session_02,OnePlus Ace 6T,RID-0429|EVENT
+test/translation/s02_translation_002.png,test,translation,session_02,OnePlus Ace 6T,RID-0304|LEFT
+test/translation/s02_translation_004.png,test,translation,session_02,OnePlus Ace 6T,RID-0326|REALLY
+test/translation/s02_translation_005.png,test,translation,session_02,OnePlus Ace 6T,RID-0424|WRITE
+test/translation/s02_translation_006.png,test,translation,session_02,OnePlus Ace 6T,RID-0366|PERSON
+test/translation/s02_translation_007.png,test,translation,session_02,OnePlus Ace 6T,RID-0367|BELOW
+test/translation/s02_translation_008.png,test,translation,session_02,OnePlus Ace 6T,RID-0422|AUDIO
+test/translation/s02_translation_009.png,test,translation,session_02,OnePlus Ace 6T,RID-0322|NOVEMBER
+test/translation/s02_translation_010.png,test,translation,session_02,OnePlus Ace 6T,RID-0355|ISSUES
+test/translation/s02_translation_011.png,test,translation,session_02,OnePlus Ace 6T,RID-0345|FRIEND
+test/translation/s02_translation_014.png,test,translation,session_02,OnePlus Ace 6T,RID-0323|MARKET
+test/translation/s02_translation_015.png,test,translation,session_02,OnePlus Ace 6T,RID-0306|ESTATE
+test/translation/s02_translation_016.png,test,translation,session_02,OnePlus Ace 6T,RID-0321|OCTOBER
+test/translation/s02_translation_017.png,test,translation,session_02,OnePlus Ace 6T,RID-0348|STUDY
+test/translation/s02_translation_018.png,test,translation,session_02,OnePlus Ace 6T,RID-0371|PARTY
+test/translation/s02_translation_019.png,test,translation,session_02,OnePlus Ace 6T,RID-0354|LOOKING
+test/translation/s02_translation_020.png,test,translation,session_02,OnePlus Ace 6T,RID-0448|CHILD
+test/translation/s02_translation_021.png,test,translation,session_02,OnePlus Ace 6T,RID-0430|RELEASE
+test/translation/s02_translation_022.png,test,translation,session_02,OnePlus Ace 6T,RID-0312|NOTE
+test/translation/s02_translation_023.png,test,translation,session_02,OnePlus Ace 6T,RID-0440|STAR
+test/translation/s02_translation_024.png,test,translation,session_02,OnePlus Ace 6T,RID-0307|SELECT
+test/translation/s02_translation_025.png,test,translation,session_02,OnePlus Ace 6T,RID-0418|COURT
+test/translation/s02_translation_026.png,test,translation,session_02,OnePlus Ace 6T,RID-0399|CLUB
+test/translation/s02_translation_027.png,test,translation,session_02,OnePlus Ace 6T,RID-0356|APRIL
+test/translation/s02_translation_029.png,test,translation,session_02,OnePlus Ace 6T,RID-0332|HUMAN
+test/translation/s03_translation_003.png,test,translation,session_03,iQOO 7,RID-1397|SAMSUNG
+test/translation/s03_translation_005.png,test,translation,session_03,iQOO 7,RID-1441|TOWARDS
+test/translation/s03_translation_006.png,test,translation,session_03,iQOO 7,RID-1480|MENTAL
+test/translation/s03_translation_007.png,test,translation,session_03,iQOO 7,RID-1380|JOINT
+test/translation/s03_translation_008.png,test,translation,session_03,iQOO 7,RID-1499|FAILURE
+test/translation/s03_translation_009.png,test,translation,session_03,iQOO 7,RID-1492|GAMMA
+test/translation/s03_translation_010.png,test,translation,session_03,iQOO 7,RID-1398|LIMIT
+test/translation/s03_translation_011.png,test,translation,session_03,iQOO 7,RID-1498|COUNTER
+test/translation/s03_translation_012.png,test,translation,session_03,iQOO 7,RID-1415|HEAVY
+test/translation/s03_translation_013.png,test,translation,session_03,iQOO 7,RID-1414|TAGS
+test/translation/s03_translation_015.png,test,translation,session_03,iQOO 7,RID-1495|SNOW
+test/translation/s03_translation_016.png,test,translation,session_03,iQOO 7,RID-1433|IPOD
+test/translation/s03_translation_018.png,test,translation,session_03,iQOO 7,RID-1447|MAGIC
+test/translation/s03_translation_020.png,test,translation,session_03,iQOO 7,RID-1389|HEARING
+test/translation/s03_translation_021.png,test,translation,session_03,iQOO 7,RID-1486|ATTACK
+test/translation/s03_translation_023.png,test,translation,session_03,iQOO 7,RID-1386|GROWING
+test/translation/s03_translation_024.png,test,translation,session_03,iQOO 7,RID-1425|ORANGE
+test/translation/s03_translation_025.png,test,translation,session_03,iQOO 7,RID-1464|QUARTER
+test/translation/s03_translation_026.png,test,translation,session_03,iQOO 7,RID-1364|ARIZONA
+test/translation/s03_translation_027.png,test,translation,session_03,iQOO 7,RID-1403|WORKED
+test/translation/s03_translation_028.png,test,translation,session_03,iQOO 7,RID-1439|TOUCH
+test/translation/s03_translation_029.png,test,translation,session_03,iQOO 7,RID-1354|SANTA
+test/translation/s04_translation_001.png,test,translation,session_04,iQOO 7,RID-1317|MINUTE
+test/translation/s04_translation_002.png,test,translation,session_04,iQOO 7,RID-1346|MEASURES
+test/translation/s04_translation_003.png,test,translation,session_04,iQOO 7,RID-1217|RELEVANT
+test/translation/s04_translation_005.png,test,translation,session_04,iQOO 7,RID-1211|SWITCH
+test/translation/s04_translation_006.png,test,translation,session_04,iQOO 7,RID-1207|BEGIN
+test/translation/s04_translation_007.png,test,translation,session_04,iQOO 7,RID-1202|BOTTOM
+test/translation/s04_translation_008.png,test,translation,session_04,iQOO 7,RID-1228|SKIP
+test/translation/s04_translation_011.png,test,translation,session_04,iQOO 7,RID-1251|RANDOM
+test/translation/s04_translation_013.png,test,translation,session_04,iQOO 7,RID-1225|DEMAND
+test/translation/s04_translation_014.png,test,translation,session_04,iQOO 7,RID-1242|SEVEN
+test/translation/s04_translation_016.png,test,translation,session_04,iQOO 7,RID-1298|ORAL
+test/translation/s04_translation_018.png,test,translation,session_04,iQOO 7,RID-1291|XBOX
+test/translation/s04_translation_019.png,test,translation,session_04,iQOO 7,RID-1226|SQUARE
+test/translation/s04_translation_020.png,test,translation,session_04,iQOO 7,RID-1265|CHANCE
+test/translation/s04_translation_021.png,test,translation,session_04,iQOO 7,RID-1287|PERHAPS
+test/translation/s04_translation_023.png,test,translation,session_04,iQOO 7,RID-1340|CLAIM
+test/translation/s04_translation_024.png,test,translation,session_04,iQOO 7,RID-1334|COUNT
+test/translation/s04_translation_026.png,test,translation,session_04,iQOO 7,RID-1332|MASS
+test/translation/s04_translation_027.png,test,translation,session_04,iQOO 7,RID-1307|GRADUATE
+test/translation/s04_translation_028.png,test,translation,session_04,iQOO 7,RID-1324|PHASE
+test/translation/s04_translation_029.png,test,translation,session_04,iQOO 7,RID-1302|ROOT
+test/translation/s04_translation_030.png,test,translation,session_04,iQOO 7,RID-1342|SURGERY
+test/translation/s05_translation_001.png,test,translation,session_05,HUAWEI Mate 80,RID-1069|BORN
+test/translation/s05_translation_002.png,test,translation,session_05,HUAWEI Mate 80,RID-1057|PARTNER
+test/translation/s05_translation_004.png,test,translation,session_05,HUAWEI Mate 80,RID-1074|MAYBE
+test/translation/s05_translation_006.png,test,translation,session_05,HUAWEI Mate 80,RID-1061|MISSION
+test/translation/s05_translation_008.png,test,translation,session_05,HUAWEI Mate 80,RID-1099|DEFINED
+test/translation/s05_translation_011.png,test,translation,session_05,HUAWEI Mate 80,RID-1073|DETAILED
+test/translation/s05_translation_012.png,test,translation,session_05,HUAWEI Mate 80,RID-1081|PRETTY
+test/translation/s05_translation_013.png,test,translation,session_05,HUAWEI Mate 80,RID-1176|FORMER
+test/translation/s05_translation_014.png,test,translation,session_05,HUAWEI Mate 80,RID-1119|TEACHERS
+test/translation/s05_translation_016.png,test,translation,session_05,HUAWEI Mate 80,RID-1120|ISBN
+test/translation/s05_translation_020.png,test,translation,session_05,HUAWEI Mate 80,RID-1153|WORKERS
+test/translation/s05_translation_022.png,test,translation,session_05,HUAWEI Mate 80,RID-1116|VISUAL
+test/translation/s05_translation_023.png,test,translation,session_05,HUAWEI Mate 80,RID-1177|HITS
+test/translation/s05_translation_026.png,test,translation,session_05,HUAWEI Mate 80,RID-1106|REMOTE
+test/translation/s05_translation_027.png,test,translation,session_05,HUAWEI Mate 80,RID-1187|COLUMBIA
+test/translation/s05_translation_028.png,test,translation,session_05,HUAWEI Mate 80,RID-1063|STRING
+test/translation/s05_translation_030.png,test,translation,session_05,HUAWEI Mate 80,RID-1133|PARIS
+test/translation/s06_translation_001.png,test,translation,session_06,HUAWEI Mate 80,RID-0823|IDEAS
+test/translation/s06_translation_002.png,test,translation,session_06,HUAWEI Mate 80,RID-0831|MALE
+test/translation/s06_translation_003.png,test,translation,session_06,HUAWEI Mate 80,RID-0855|BROWSER
+test/translation/s06_translation_004.png,test,translation,session_06,HUAWEI Mate 80,RID-0815|CONSUMER
+test/translation/s06_translation_005.png,test,translation,session_06,HUAWEI Mate 80,RID-0835|ALMOST
+test/translation/s06_translation_006.png,test,translation,session_06,HUAWEI Mate 80,RID-0882|PRIOR
+test/translation/s06_translation_008.png,test,translation,session_06,HUAWEI Mate 80,RID-0884|READY
+test/translation/s06_translation_009.png,test,translation,session_06,HUAWEI Mate 80,RID-0875|HAPPY
+test/translation/s06_translation_012.png,test,translation,session_06,HUAWEI Mate 80,RID-0898|VALLEY
+test/translation/s06_translation_013.png,test,translation,session_06,HUAWEI Mate 80,RID-0775|CAREER
+test/translation/s06_translation_014.png,test,translation,session_06,HUAWEI Mate 80,RID-0762|LOWER
+test/translation/s06_translation_015.png,test,translation,session_06,HUAWEI Mate 80,RID-0803|SHOWN
+test/translation/s06_translation_016.png,test,translation,session_06,HUAWEI Mate 80,RID-0840|EDITOR
+test/translation/s06_translation_018.png,test,translation,session_06,HUAWEI Mate 80,RID-0838|MULTIPLE
+test/translation/s06_translation_020.png,test,translation,session_06,HUAWEI Mate 80,RID-0791|LESBIAN
+test/translation/s06_translation_021.png,test,translation,session_06,HUAWEI Mate 80,RID-0890|SIMPLY
+test/translation/s06_translation_022.png,test,translation,session_06,HUAWEI Mate 80,RID-0844|FOCUS
+test/translation/s06_translation_023.png,test,translation,session_06,HUAWEI Mate 80,RID-0753|SOLUTION
+test/translation/s06_translation_024.png,test,translation,session_06,HUAWEI Mate 80,RID-0772|BUSH
+test/translation/s06_translation_025.png,test,translation,session_06,HUAWEI Mate 80,RID-0790|OBJECT
+test/translation/s06_translation_027.png,test,translation,session_06,HUAWEI Mate 80,RID-0761|CERTAIN
+test/translation/s06_translation_029.png,test,translation,session_06,HUAWEI Mate 80,RID-0822|MODE
+test/translation/s06_translation_030.png,test,translation,session_06,HUAWEI Mate 80,RID-0818|ARTIST
+test/translation/s07_translation_001.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1022|PREV
+test/translation/s07_translation_002.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0984|TRIAL
+test/translation/s07_translation_003.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0951|WARNING
+test/translation/s07_translation_005.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0930|WILLIAM
+test/translation/s07_translation_007.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0913|KITCHEN
+test/translation/s07_translation_008.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0933|DISTANCE
+test/translation/s07_translation_009.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1009|PASS
+test/translation/s07_translation_010.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0935|PETER
+test/translation/s07_translation_011.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0955|FORWARD
+test/translation/s07_translation_012.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0975|AGENT
+test/translation/s07_translation_013.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0995|FITNESS
+test/translation/s07_translation_014.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1015|FEES
+test/translation/s07_translation_015.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0968|MOTHER
+test/translation/s07_translation_016.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0988|COOL
+test/translation/s07_translation_020.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1028|PACIFIC
+test/translation/s07_translation_021.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1005|DEVELOP
+test/translation/s07_translation_023.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1048|DEEP
+test/translation/s07_translation_024.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1045|IRAQ
+test/translation/s07_translation_025.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1029|MOUNTAIN
+test/translation/s07_translation_026.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0920|ITALY
+test/translation/s07_translation_027.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0940|EXTRA
+test/translation/s07_translation_028.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-1044|REQUIRE
+test/translation/s07_translation_029.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0931|EXPRESS
+test/translation/s07_translation_030.png,test,translation,session_07,HUAWEI Mate 60 Pro,RID-0998|ASIA
+test/translation/s08_translation_001.png,test,translation,session_08,HUAWEI Mate 80,RID-0503|GOLD
+test/translation/s08_translation_002.png,test,translation,session_08,HUAWEI Mate 80,RID-0480|ONCE
+test/translation/s08_translation_003.png,test,translation,session_08,HUAWEI Mate 80,RID-0543|SOUND
+test/translation/s08_translation_004.png,test,translation,session_08,HUAWEI Mate 80,RID-0451|SHARE
+test/translation/s08_translation_007.png,test,translation,session_08,HUAWEI Mate 80,RID-0520|PERIOD
+test/translation/s08_translation_008.png,test,translation,session_08,HUAWEI Mate 80,RID-0560|CENTRE
+test/translation/s08_translation_009.png,test,translation,session_08,HUAWEI Mate 80,RID-0479|ARCHIVE
+test/translation/s08_translation_012.png,test,translation,session_08,HUAWEI Mate 80,RID-0575|COVER
+test/translation/s08_translation_015.png,test,translation,session_08,HUAWEI Mate 80,RID-0556|FINAL
+test/translation/s08_translation_017.png,test,translation,session_08,HUAWEI Mate 80,RID-0542|MILES
+test/translation/s08_translation_018.png,test,translation,session_08,HUAWEI Mate 80,RID-0582|FACT
+test/translation/s08_translation_020.png,test,translation,session_08,HUAWEI Mate 80,RID-0586|TECH
+test/translation/s08_translation_021.png,test,translation,session_08,HUAWEI Mate 80,RID-0475|SELF
+test/translation/s08_translation_022.png,test,translation,session_08,HUAWEI Mate 80,RID-0465|JOURNAL
+test/translation/s08_translation_023.png,test,translation,session_08,HUAWEI Mate 80,RID-0528|DONE
+test/translation/s08_translation_024.png,test,translation,session_08,HUAWEI Mate 80,RID-0568|THIRD
+test/translation/s08_translation_025.png,test,translation,session_08,HUAWEI Mate 80,RID-0489|TELL
+test/translation/s08_translation_026.png,test,translation,session_08,HUAWEI Mate 80,RID-0549|MATERIAL
+test/translation/s08_translation_027.png,test,translation,session_08,HUAWEI Mate 80,RID-0510|POWERED
+test/translation/s08_translation_029.png,test,translation,session_08,HUAWEI Mate 80,RID-0541|EARLY
+test/translation/s08_translation_031.png,test,translation,session_08,HUAWEI Mate 80,RID-0464|STORIES
+test/translation/s08_translation_032.png,test,translation,session_08,HUAWEI Mate 80,RID-0524|OFFICIAL
+test/translation/s08_translation_033.png,test,translation,session_08,HUAWEI Mate 80,RID-0593|GERMANY
+test/zoom/s01_zoom_001.png,test,zoom,session_01,OnePlus Ace 6T,RID-0637|QUICK
+test/zoom/s01_zoom_002.png,test,zoom,session_01,OnePlus Ace 6T,RID-0718|STOP
+test/zoom/s01_zoom_003.png,test,zoom,session_01,OnePlus Ace 6T,RID-0646|LATER
+test/zoom/s01_zoom_004.png,test,zoom,session_01,OnePlus Ace 6T,RID-0700|EUROPEAN
+test/zoom/s01_zoom_005.png,test,zoom,session_01,OnePlus Ace 6T,RID-0614|GIRL
+test/zoom/s01_zoom_006.png,test,zoom,session_01,OnePlus Ace 6T,RID-0714|ENGINE
+test/zoom/s01_zoom_007.png,test,zoom,session_01,OnePlus Ace 6T,RID-0725|SOON
+test/zoom/s01_zoom_008.png,test,zoom,session_01,OnePlus Ace 6T,RID-0623|POLICIES
+test/zoom/s01_zoom_010.png,test,zoom,session_01,OnePlus Ace 6T,RID-0677|YELLOW
+test/zoom/s01_zoom_011.png,test,zoom,session_01,OnePlus Ace 6T,RID-0671|BRAND
+test/zoom/s01_zoom_012.png,test,zoom,session_01,OnePlus Ace 6T,RID-0659|HOLIDAY
+test/zoom/s01_zoom_014.png,test,zoom,session_01,OnePlus Ace 6T,RID-0670|FACE
+test/zoom/s01_zoom_016.png,test,zoom,session_01,OnePlus Ace 6T,RID-0647|BASIC
+test/zoom/s01_zoom_017.png,test,zoom,session_01,OnePlus Ace 6T,RID-0696|GROWTH
+test/zoom/s01_zoom_018.png,test,zoom,session_01,OnePlus Ace 6T,RID-0688|SHOES
+test/zoom/s01_zoom_020.png,test,zoom,session_01,OnePlus Ace 6T,RID-0733|HELD
+test/zoom/s01_zoom_021.png,test,zoom,session_01,OnePlus Ace 6T,RID-0672|DISCOUNT
+test/zoom/s01_zoom_022.png,test,zoom,session_01,OnePlus Ace 6T,RID-0642|FRIDAY
+test/zoom/s01_zoom_023.png,test,zoom,session_01,OnePlus Ace 6T,RID-0609|RECEIVED
+test/zoom/s01_zoom_024.png,test,zoom,session_01,OnePlus Ace 6T,RID-0709|CASH
+test/zoom/s01_zoom_025.png,test,zoom,session_01,OnePlus Ace 6T,RID-0655|PRACTICE
+test/zoom/s01_zoom_027.png,test,zoom,session_01,OnePlus Ace 6T,RID-0704|DRUG
+test/zoom/s01_zoom_028.png,test,zoom,session_01,OnePlus Ace 6T,RID-0621|METHODS
+test/zoom/s01_zoom_029.png,test,zoom,session_01,OnePlus Ace 6T,RID-0721|DOUBLE
+test/zoom/s01_zoom_031.png,test,zoom,session_01,OnePlus Ace 6T,RID-0618|RECEIVE
+test/zoom/s02_zoom_002.png,test,zoom,session_02,OnePlus Ace 6T,RID-0432|REQUEST
+test/zoom/s02_zoom_003.png,test,zoom,session_02,OnePlus Ace 6T,RID-0331|PLAN
+test/zoom/s02_zoom_004.png,test,zoom,session_02,OnePlus Ace 6T,RID-0376|LEGAL
+test/zoom/s02_zoom_006.png,test,zoom,session_02,OnePlus Ace 6T,RID-0337|MOVIE
+test/zoom/s02_zoom_007.png,test,zoom,session_02,OnePlus Ace 6T,RID-0327|ACTION
+test/zoom/s02_zoom_008.png,test,zoom,session_02,OnePlus Ace 6T,RID-0349|CART
+test/zoom/s02_zoom_009.png,test,zoom,session_02,OnePlus Ace 6T,RID-0305|TEAM
+test/zoom/s02_zoom_010.png,test,zoom,session_02,OnePlus Ace 6T,RID-0343|MEDICAL
+test/zoom/s02_zoom_014.png,test,zoom,session_02,OnePlus Ace 6T,RID-0375|OFFERS
+test/zoom/s02_zoom_015.png,test,zoom,session_02,OnePlus Ace 6T,RID-0303|ENGLISH
+test/zoom/s02_zoom_017.png,test,zoom,session_02,OnePlus Ace 6T,RID-0449|KEEP
+test/zoom/s02_zoom_018.png,test,zoom,session_02,OnePlus Ace 6T,RID-0342|GOING
+test/zoom/s02_zoom_019.png,test,zoom,session_02,OnePlus Ace 6T,RID-0442|SPACE
+test/zoom/s02_zoom_020.png,test,zoom,session_02,OnePlus Ace 6T,RID-0368|MOBILE
+test/zoom/s02_zoom_022.png,test,zoom,session_02,OnePlus Ace 6T,RID-0444|LONDON
+test/zoom/s02_zoom_023.png,test,zoom,session_02,OnePlus Ace 6T,RID-0426|BLUE
+test/zoom/s02_zoom_024.png,test,zoom,session_02,OnePlus Ace 6T,RID-0320|START
+test/zoom/s02_zoom_025.png,test,zoom,session_02,OnePlus Ace 6T,RID-0450|ENTER
+test/zoom/s02_zoom_026.png,test,zoom,session_02,OnePlus Ace 6T,RID-0370|BLOG
+test/zoom/s02_zoom_027.png,test,zoom,session_02,OnePlus Ace 6T,RID-0391|CREATE
+test/zoom/s02_zoom_028.png,test,zoom,session_02,OnePlus Ace 6T,RID-0412|STATUS
+test/zoom/s02_zoom_029.png,test,zoom,session_02,OnePlus Ace 6T,RID-0339|BETTER
+test/zoom/s03_zoom_001.png,test,zoom,session_03,iQOO 7,RID-1391|THERAPY
+test/zoom/s03_zoom_003.png,test,zoom,session_03,iQOO 7,RID-1357|EXERCISE
+test/zoom/s03_zoom_004.png,test,zoom,session_03,iQOO 7,RID-1457|RANK
+test/zoom/s03_zoom_005.png,test,zoom,session_03,iQOO 7,RID-1461|VIRUS
+test/zoom/s03_zoom_006.png,test,zoom,session_03,iQOO 7,RID-1361|ISRAEL
+test/zoom/s03_zoom_008.png,test,zoom,session_03,iQOO 7,RID-1402|CREEK
+test/zoom/s03_zoom_009.png,test,zoom,session_03,iQOO 7,RID-1491|RECIPES
+test/zoom/s03_zoom_011.png,test,zoom,session_03,iQOO 7,RID-1473|MISSING
+test/zoom/s03_zoom_015.png,test,zoom,session_03,iQOO 7,RID-1383|ATTORNEY
+test/zoom/s03_zoom_016.png,test,zoom,session_03,iQOO 7,RID-1483|EXTENDED
+test/zoom/s03_zoom_017.png,test,zoom,session_03,iQOO 7,RID-1444|SUGGEST
+test/zoom/s03_zoom_018.png,test,zoom,session_03,iQOO 7,RID-1405|URBAN
+test/zoom/s03_zoom_019.png,test,zoom,session_03,iQOO 7,RID-1366|FUEL
+test/zoom/s03_zoom_021.png,test,zoom,session_03,iQOO 7,RID-1448|MOUNT
+test/zoom/s03_zoom_023.png,test,zoom,session_03,iQOO 7,RID-1367|FLIGHT
+test/zoom/s03_zoom_024.png,test,zoom,session_03,iQOO 7,RID-1467|KONG
+test/zoom/s03_zoom_025.png,test,zoom,session_03,iQOO 7,RID-1430|MARINE
+test/zoom/s03_zoom_026.png,test,zoom,session_03,iQOO 7,RID-1432|FINDING
+test/zoom/s03_zoom_027.png,test,zoom,session_03,iQOO 7,RID-1474|DIED
+test/zoom/s03_zoom_028.png,test,zoom,session_03,iQOO 7,RID-1376|ROSE
+test/zoom/s03_zoom_029.png,test,zoom,session_03,iQOO 7,RID-1394|UPPER
+test/zoom/s04_zoom_001.png,test,zoom,session_04,iQOO 7,RID-1348|MISS
+test/zoom/s04_zoom_002.png,test,zoom,session_04,iQOO 7,RID-1236|NATION
+test/zoom/s04_zoom_003.png,test,zoom,session_04,iQOO 7,RID-1216|SUITE
+test/zoom/s04_zoom_006.png,test,zoom,session_04,iQOO 7,RID-1239|PIECE
+test/zoom/s04_zoom_007.png,test,zoom,session_04,iQOO 7,RID-1238|LOTS
+test/zoom/s04_zoom_008.png,test,zoom,session_04,iQOO 7,RID-1253|DVDS
+test/zoom/s04_zoom_009.png,test,zoom,session_04,iQOO 7,RID-1235|CHARLES
+test/zoom/s04_zoom_010.png,test,zoom,session_04,iQOO 7,RID-1229|DIET
+test/zoom/s04_zoom_011.png,test,zoom,session_04,iQOO 7,RID-1227|ADVANCE
+test/zoom/s04_zoom_013.png,test,zoom,session_04,iQOO 7,RID-1241|FIRM
+test/zoom/s04_zoom_014.png,test,zoom,session_04,iQOO 7,RID-1297|EASILY
+test/zoom/s04_zoom_015.png,test,zoom,session_04,iQOO 7,RID-1294|BUYER
+test/zoom/s04_zoom_016.png,test,zoom,session_04,iQOO 7,RID-1276|CLINICAL
+test/zoom/s04_zoom_019.png,test,zoom,session_04,iQOO 7,RID-1267|BALL
+test/zoom/s04_zoom_020.png,test,zoom,session_04,iQOO 7,RID-1264|GIVING
+test/zoom/s04_zoom_021.png,test,zoom,session_04,iQOO 7,RID-1261|WHOSE
+test/zoom/s04_zoom_022.png,test,zoom,session_04,iQOO 7,RID-1318|PROVIDER
+test/zoom/s04_zoom_023.png,test,zoom,session_04,iQOO 7,RID-1313|SCOTT
+test/zoom/s04_zoom_024.png,test,zoom,session_04,iQOO 7,RID-1269|LISTEN
+test/zoom/s04_zoom_025.png,test,zoom,session_04,iQOO 7,RID-1310|INITIAL
+test/zoom/s04_zoom_026.png,test,zoom,session_04,iQOO 7,RID-1305|ZEALAND
+test/zoom/s04_zoom_027.png,test,zoom,session_04,iQOO 7,RID-1328|INSTALL
+test/zoom/s04_zoom_029.png,test,zoom,session_04,iQOO 7,RID-1301|EDGE
+test/zoom/s04_zoom_030.png,test,zoom,session_04,iQOO 7,RID-1343|PATCH
+test/zoom/s05_zoom_001.png,test,zoom,session_05,HUAWEI Mate 80,RID-1141|ELECTRIC
+test/zoom/s05_zoom_002.png,test,zoom,session_05,HUAWEI Mate 80,RID-1183|AGENCIES
+test/zoom/s05_zoom_003.png,test,zoom,session_05,HUAWEI Mate 80,RID-1056|POLITICS
+test/zoom/s05_zoom_004.png,test,zoom,session_05,HUAWEI Mate 80,RID-1087|YOUTH
+test/zoom/s05_zoom_005.png,test,zoom,session_05,HUAWEI Mate 80,RID-1083|SOUTHERN
+test/zoom/s05_zoom_006.png,test,zoom,session_05,HUAWEI Mate 80,RID-1145|RESPECT
+test/zoom/s05_zoom_007.png,test,zoom,session_05,HUAWEI Mate 80,RID-1067|RELEASED
+test/zoom/s05_zoom_008.png,test,zoom,session_05,HUAWEI Mate 80,RID-1186|MICHIGAN
+test/zoom/s05_zoom_009.png,test,zoom,session_05,HUAWEI Mate 80,RID-1180|JACK
+test/zoom/s05_zoom_010.png,test,zoom,session_05,HUAWEI Mate 80,RID-1170|BEYOND
+test/zoom/s05_zoom_012.png,test,zoom,session_05,HUAWEI Mate 80,RID-1134|OHIO
+test/zoom/s05_zoom_013.png,test,zoom,session_05,HUAWEI Mate 80,RID-1082|SPAIN
+test/zoom/s05_zoom_014.png,test,zoom,session_05,HUAWEI Mate 80,RID-1164|LORD
+test/zoom/s05_zoom_017.png,test,zoom,session_05,HUAWEI Mate 80,RID-1175|ACCEPTED
+test/zoom/s05_zoom_018.png,test,zoom,session_05,HUAWEI Mate 80,RID-1123|BLOCK
+test/zoom/s05_zoom_021.png,test,zoom,session_05,HUAWEI Mate 80,RID-1070|RACE
+test/zoom/s05_zoom_022.png,test,zoom,session_05,HUAWEI Mate 80,RID-1139|FULLY
+test/zoom/s05_zoom_023.png,test,zoom,session_05,HUAWEI Mate 80,RID-1136|SECTOR
+test/zoom/s05_zoom_024.png,test,zoom,session_05,HUAWEI Mate 80,RID-1143|DRIVER
+test/zoom/s05_zoom_025.png,test,zoom,session_05,HUAWEI Mate 80,RID-1126|CIVIL
+test/zoom/s05_zoom_026.png,test,zoom,session_05,HUAWEI Mate 80,RID-1088|PRESSURE
+test/zoom/s05_zoom_027.png,test,zoom,session_05,HUAWEI Mate 80,RID-1135|GETS
+test/zoom/s05_zoom_028.png,test,zoom,session_05,HUAWEI Mate 80,RID-1140|FATHER
+test/zoom/s05_zoom_030.png,test,zoom,session_05,HUAWEI Mate 80,RID-1185|SPANISH
+test/zoom/s06_zoom_002.png,test,zoom,session_06,HUAWEI Mate 80,RID-0801|SAMPLE
+test/zoom/s06_zoom_003.png,test,zoom,session_06,HUAWEI Mate 80,RID-0871|DEAL
+test/zoom/s06_zoom_004.png,test,zoom,session_06,HUAWEI Mate 80,RID-0841|CAUSE
+test/zoom/s06_zoom_005.png,test,zoom,session_06,HUAWEI Mate 80,RID-0895|FAVORITE
+test/zoom/s06_zoom_006.png,test,zoom,session_06,HUAWEI Mate 80,RID-0824|FUND
+test/zoom/s06_zoom_007.png,test,zoom,session_06,HUAWEI Mate 80,RID-0836|TOOK
+test/zoom/s06_zoom_008.png,test,zoom,session_06,HUAWEI Mate 80,RID-0878|THANK
+test/zoom/s06_zoom_009.png,test,zoom,session_06,HUAWEI Mate 80,RID-0880|UNIQUE
+test/zoom/s06_zoom_010.png,test,zoom,session_06,HUAWEI Mate 80,RID-0883|SPORT
+test/zoom/s06_zoom_012.png,test,zoom,session_06,HUAWEI Mate 80,RID-0800|FOLLOW
+test/zoom/s06_zoom_014.png,test,zoom,session_06,HUAWEI Mate 80,RID-0780|HUGE
+test/zoom/s06_zoom_015.png,test,zoom,session_06,HUAWEI Mate 80,RID-0771|SKILLS
+test/zoom/s06_zoom_016.png,test,zoom,session_06,HUAWEI Mate 80,RID-0868|HILL
+test/zoom/s06_zoom_017.png,test,zoom,session_06,HUAWEI Mate 80,RID-0769|HOMEPAGE
+test/zoom/s06_zoom_018.png,test,zoom,session_06,HUAWEI Mate 80,RID-0897|MASTER
+test/zoom/s06_zoom_019.png,test,zoom,session_06,HUAWEI Mate 80,RID-0900|PROBABLY
+test/zoom/s06_zoom_022.png,test,zoom,session_06,HUAWEI Mate 80,RID-0808|FLASH
+test/zoom/s06_zoom_023.png,test,zoom,session_06,HUAWEI Mate 80,RID-0833|CUSTOM
+test/zoom/s06_zoom_024.png,test,zoom,session_06,HUAWEI Mate 80,RID-0891|EVIDENCE
+test/zoom/s06_zoom_026.png,test,zoom,session_06,HUAWEI Mate 80,RID-0784|MOVE
+test/zoom/s06_zoom_027.png,test,zoom,session_06,HUAWEI Mate 80,RID-0848|IDEA
+test/zoom/s06_zoom_028.png,test,zoom,session_06,HUAWEI Mate 80,RID-0793|LOGO
+test/zoom/s06_zoom_029.png,test,zoom,session_06,HUAWEI Mate 80,RID-0885|FEED
+test/zoom/s06_zoom_030.png,test,zoom,session_06,HUAWEI Mate 80,RID-0873|CHICAGO
+test/zoom/s07_zoom_001.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0960|DIRECTLY
+test/zoom/s07_zoom_002.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0980|TEACHING
+test/zoom/s07_zoom_003.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0957|OWNER
+test/zoom/s07_zoom_004.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1019|SKIN
+test/zoom/s07_zoom_006.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1000|ABSTRACT
+test/zoom/s07_zoom_007.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1027|DATING
+test/zoom/s07_zoom_008.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0906|ANTI
+test/zoom/s07_zoom_009.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1020|GRAPHICS
+test/zoom/s07_zoom_010.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0989|NORMAL
+test/zoom/s07_zoom_013.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0986|INSTEAD
+test/zoom/s07_zoom_015.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0956|FLOWERS
+test/zoom/s07_zoom_016.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0967|TRYING
+test/zoom/s07_zoom_019.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0907|EARTH
+test/zoom/s07_zoom_020.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1040|BUYING
+test/zoom/s07_zoom_021.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1038|FLOOR
+test/zoom/s07_zoom_022.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0993|METAL
+test/zoom/s07_zoom_023.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0958|RETAIL
+test/zoom/s07_zoom_024.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0917|WEDDING
+test/zoom/s07_zoom_025.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1046|BOYS
+test/zoom/s07_zoom_027.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1016|VACATION
+test/zoom/s07_zoom_029.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-1024|EXPECTED
+test/zoom/s07_zoom_030.png,test,zoom,session_07,HUAWEI Mate 60 Pro,RID-0977|MODERN
+test/zoom/s08_zoom_001.png,test,zoom,session_08,HUAWEI Mate 80,RID-0506|SHORT
+test/zoom/s08_zoom_003.png,test,zoom,session_08,HUAWEI Mate 80,RID-0547|DOCUMENT
+test/zoom/s08_zoom_005.png,test,zoom,session_08,HUAWEI Mate 80,RID-0591|OFTEN
+test/zoom/s08_zoom_006.png,test,zoom,session_08,HUAWEI Mate 80,RID-0600|RISK
+test/zoom/s08_zoom_008.png,test,zoom,session_08,HUAWEI Mate 80,RID-0598|THOUGH
+test/zoom/s08_zoom_009.png,test,zoom,session_08,HUAWEI Mate 80,RID-0526|LAND
+test/zoom/s08_zoom_011.png,test,zoom,session_08,HUAWEI Mate 80,RID-0579|PERCENT
+test/zoom/s08_zoom_012.png,test,zoom,session_08,HUAWEI Mate 80,RID-0463|POPULAR
+test/zoom/s08_zoom_013.png,test,zoom,session_08,HUAWEI Mate 80,RID-0534|DIRECT
+test/zoom/s08_zoom_014.png,test,zoom,session_08,HUAWEI Mate 80,RID-0574|AUTO
+test/zoom/s08_zoom_016.png,test,zoom,session_08,HUAWEI Mate 80,RID-0482|LEAST
+test/zoom/s08_zoom_017.png,test,zoom,session_08,HUAWEI Mate 80,RID-0596|INCLUDED
+test/zoom/s08_zoom_018.png,test,zoom,session_08,HUAWEI Mate 80,RID-0472|UNTIL
+test/zoom/s08_zoom_019.png,test,zoom,session_08,HUAWEI Mate 80,RID-0572|TIPS
+test/zoom/s08_zoom_020.png,test,zoom,session_08,HUAWEI Mate 80,RID-0493|HAVING
+test/zoom/s08_zoom_021.png,test,zoom,session_08,HUAWEI Mate 80,RID-0546|EITHER
+test/zoom/s08_zoom_022.png,test,zoom,session_08,HUAWEI Mate 80,RID-0458|TERM
+test/zoom/s08_zoom_023.png,test,zoom,session_08,HUAWEI Mate 80,RID-0509|LIMITED
+test/zoom/s08_zoom_025.png,test,zoom,session_08,HUAWEI Mate 80,RID-0461|DELIVERY
+test/zoom/s08_zoom_026.png,test,zoom,session_08,HUAWEI Mate 80,RID-0501|SPECIFIC
+test/zoom/s08_zoom_027.png,test,zoom,session_08,HUAWEI Mate 80,RID-0517|WHETHER
+test/zoom/s08_zoom_028.png,test,zoom,session_08,HUAWEI Mate 80,RID-0537|STYLE
+test/zoom/s08_zoom_029.png,test,zoom,session_08,HUAWEI Mate 80,RID-0497|STUDIES
+test/zoom/s08_zoom_030.png,test,zoom,session_08,HUAWEI Mate 80,RID-0564|TRUE
