@@ -82,3 +82,7 @@ The images and per-image results are on the [`data` branch](https://github.com/A
     git clone --single-branch --branch data https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR.git QRCODE-IR-data
 
 To fetch the code without the images, add `--single-branch` when cloning `main`.
+
+## Licence
+
+Code and trained weights: MIT, copyright 2026 Ali A. Alsaffar (`LICENSE`). Synthetic images on the `data` branch: CC BY 4.0. Third-party files keep their own licences; see `THIRD_PARTY_NOTICES.md`.
