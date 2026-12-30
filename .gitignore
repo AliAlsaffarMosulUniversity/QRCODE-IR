@@ -16,3 +16,5 @@ tmp_seed/
 seeds/tmp_*
 tmp_lenet/
 lenet/tmp_*
+tmp_app/
+app_test/*.jsonl
