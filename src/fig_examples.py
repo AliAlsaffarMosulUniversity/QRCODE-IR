@@ -1,5 +1,5 @@
 import sys;sys.argv=["x","test"]
-src=open("evalset.py").read().split("W=cv2.wechat")[0].replace('os.makedirs(mode,exist_ok=True)','');exec(src)
+src=open("src/evalset.py").read().split("W=cv2.wechat")[0].replace('os.makedirs(mode,exist_ok=True)','');exec(src)
 import json,matplotlib;matplotlib.use("Agg");import matplotlib.pyplot as plt;from casc import load
 rows,ok,_,_,cd=load("test");want=["defocus","motion","lowlight","glare"];f,ax=plt.subplots(3,4,figsize=(7,5.5));lab=["Input","Network G","Network S"]
 for j,c in enumerate(want):
@@ -12,4 +12,4 @@ for j,c in enumerate(want):
         ax[i,j].imshow(z,cmap="gray",vmin=0,vmax=255);ax[i,j].set_xticks([]);ax[i,j].set_yticks([])
         if j==0:ax[i,j].set_ylabel(lab[i],fontsize=9)
         if i==0:ax[i,j].set_title({"defocus":"Defocus: recovered","motion":"Motion: recovered","lowlight":"Low light: recovered","glare":"Glare: not recovered"}[c],fontsize=9)
-f.tight_layout();f.savefig("fig2.png",dpi=300,facecolor="white")
+f.tight_layout();f.savefig("figures/figure5_examples.png",dpi=300,facecolor="white")

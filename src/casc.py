@@ -1,5 +1,6 @@
-import json,numpy as np,collections as C
+import os,json,numpy as np,collections as C
 def load(m):
+    if not os.path.isdir(m):m="results/"+m  # published outputs when the set was not re-run
     rows=json.load(open(m+"/rows.json"));js=json.load(open(m+"/jsqr.json"));n=len(rows)
     ok={};bad={};ms={}
     for r_i,r in enumerate(rows):

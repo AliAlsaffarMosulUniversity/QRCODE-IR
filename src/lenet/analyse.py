@@ -1,10 +1,10 @@
-"""python lenet/analyse.py DATA_DIR MOTION_TEST.jsonl lenet/tmp_out_pub.json [lenet/tmp_out_re.json]"""
-import sys,json,csv,os,collections as C,numpy as np;sys.path.insert(0,".")
+"""python src/lenet/analyse.py DATA_DIR MOTION_TEST.jsonl lenet/tmp_out_pub.json [lenet/tmp_out_re.json]"""
+import sys,json,csv,os,collections as C,numpy as np;sys.path.insert(0,"src")
 from boofcv_analyse import public,T,nz
 from scipy.stats import binomtest
 D,MO=sys.argv[1:3];norm=lambda t:t.strip().replace("\r\n","\n");rng=np.random.default_rng(7)
 acc=C.defaultdict(set);G=C.defaultdict(dict);MM={}
-for l in open("boofcv/single.jsonl",encoding="utf8"):
+for l in open("data_lists/boofcv/single.jsonl",encoding="utf8"):
     r=json.loads(l);f=r["id"][0]
     for o in r["d"].values():
         for x in o:

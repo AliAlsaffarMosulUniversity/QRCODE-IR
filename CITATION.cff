@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite this repository."
+title: "Compact Neural Restoration with Decode Verification for Reading Degraded QR Codes: code, weights and results"
+type: software
+authors:
+  - family-names: Alsaffar
+    given-names: "Ali A."
+    affiliation: "University of Mosul"
+    orcid: "https://orcid.org/0009-0005-0918-893X"
+repository-code: "https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR"
+license: MIT

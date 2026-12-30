@@ -35,7 +35,7 @@ def net(a,ch,sz,title,out,top):
 f,ax=plt.subplots(figsize=(7.2,7.0));f.subplots_adjust(0.01,0.01,.99,.99);ax.set_xlim(-.5,101);ax.set_ylim(-4,101);ax.axis("off")
 net(ax,[24,40,64,96],[320,160,80,40],"(a) Networks G and S (0.43 million parameters each)","Output\n640² × 1",91)
 net(ax,[32,48,80,128,160],[320,160,80,40,20],"(b) Network M (1.59 million parameters)","Outputs\ngrey, map\n640² × 2",42)
-f.savefig("fig_arch.png",bbox_inches="tight",pad_inches=.03)
+f.savefig("figures/figure1_architecture.png",bbox_inches="tight",pad_inches=.03)
 # cascade, two panels
 f,axs=plt.subplots(2,1,figsize=(7.2,5.0));f.subplots_adjust(0.01,0.01,.99,.97,hspace=.08)
 P=[("(a) First cascade",["$T_0$\nOriginal\nimage","$T_1$\nNetwork G\nscale 1.0","$T_2$\nNetwork S\nscale 1.5","$T_3$\nNetwork S\nscale 1.0"],[GY,BL,OR,OR]),
@@ -50,4 +50,4 @@ for a,(t,b,c) in zip(axs,P):
             m=x+12.5;a.plot([x+5.5,m,m],[15,15,29],color=I,lw=1);ar(a,(m,29),(X[i+1]-8.5,29));a.text(m+.7,20,"no\npayload",fontsize=6.6,color=I,va="center")
     ar(a,(91.5,15),(96,15));a.text(96.3,15,"unread",fontsize=6.6,color=I,va="center")
     box(a,48.5,3.5,92,5,"Payload passes error correction: stop and return it",GN,7.8)
-f.savefig("fig_casc.png")
+f.savefig("figures/figure2_cascades.png")

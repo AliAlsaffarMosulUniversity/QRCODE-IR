@@ -1,5 +1,5 @@
-"""python lenet/train.py LR STEPS TOTAL OUT   (STEPS < TOTAL: pilot run)"""
-import sys,time,numpy as np,torch;sys.path.insert(0,"lenet");from net import LENet
+"""python src/lenet/train.py LR STEPS TOTAL OUT   (STEPS < TOTAL: pilot run)"""
+import sys,time,numpy as np,torch;sys.path.insert(0,"src/lenet");from net import LENet
 lr,S,TOT,OUT=float(sys.argv[1]),int(sys.argv[2]),int(sys.argv[3]),sys.argv[4];torch.manual_seed(3)
 z=np.load("train.npz");X,T=z["x"],z["c"];N=len(X)-256;m=LENet(1);o=torch.optim.AdamW(m.parameters(),lr=lr,weight_decay=1e-4);r=np.random.default_rng(0);t0=time.time();run=0
 f=lambda a:torch.from_numpy(np.ascontiguousarray(a)[:,None]).float()/255

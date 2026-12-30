@@ -1,5 +1,5 @@
 import sys;sys.argv=["x","tm"]
-src=open("evalset.py").read().split("W=cv2.wechat")[0];exec(src)
+src=open("src/evalset.py").read().split("W=cv2.wechat")[0];exec(src)
 import numpy as np
 r=np.random.default_rng([3001,0]);t,x,*_=scene(r);g=gray(degrade(x,"defocus",np.random.default_rng(1)))
 for k in("struct","gray","srcnn"):

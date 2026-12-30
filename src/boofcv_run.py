@@ -1,15 +1,15 @@
-"""Decode the BoofCV photographs with every operator. python boofcv_run.py qrcodes_v4.zip single|codes OUT.jsonl minutes"""
+"""Decode the BoofCV photographs with every operator. python src/boofcv_run.py qrcodes_v4.zip single|codes OUT.jsonl minutes"""
 import os,sys,csv,json,subprocess,time,zipfile,collections
 Z,part,OUT,lim=os.path.abspath(sys.argv[1]),sys.argv[2],os.path.abspath(sys.argv[3]),60*float(sys.argv[4]);t0=time.time()
-os.chdir(os.path.dirname(os.path.abspath(__file__)));TMP="tmp_b"+part
-sys.argv=["x",TMP];exec(open("evalset.py").read().split("def feats(g):")[0])
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));TMP="tmp_b"+part
+sys.argv=["x",TMP];exec(open("src/evalset.py").read().split("def feats(g):")[0])
 if part=="single":
-    src=open("train_motion.py").read().split('if __name__')[0];ns={};exec(src,ns);MM=ns["netm"]();MM.load_weights("motion.weights.h5");import tensorflow as tf
+    src=open("src/train_motion.py").read().split('if __name__')[0];ns={};exec(src,ns);MM=ns["netm"]();MM.load_weights("weights/motion.weights.h5");import tensorflow as tf
     FM=tf.function(lambda t:MM(t,training=False),input_signature=[tf.TensorSpec((1,None,None,1))])
     def runm(g):
         h,w=g.shape;H,W_=-(-h//32)*32,-(-w//32)*32;p=cv2.copyMakeBorder(g,0,H-h,0,W_-w,cv2.BORDER_REPLICATE);o=FM(p[None,...,None].astype(np.float32)/255).numpy()[0,:h,:w]
         return np.clip(o[...,0]*255,0,255).astype(np.uint8),(255/(1+np.exp(-o[...,1]))).astype(np.uint8)
-z=zipfile.ZipFile(Z);R=lambda f:list(csv.DictReader(open("boofcv/"+f,encoding="utf8"),delimiter=";"))
+z=zipfile.ZipFile(Z);R=lambda f:list(csv.DictReader(open("data_lists/boofcv/"+f,encoding="utf8"),delimiter=";"))
 src={r["file"]:r["source"].replace("qrcodes_v4/","qrcodes/") for r in R("list.csv")};cnt={r["file"]:int(r["codes"]) for r in R("counts.csv")}
 def quads(f):
     v=[l.split() for l in z.read(src[f].rsplit(".",1)[0]+".txt").decode().splitlines() if l.strip() and not l.startswith(("#","SETS"))]
@@ -38,7 +38,7 @@ for c in range(0,len(todo),8):
     if time.time()-t0>lim:break
     jobs=[]
     with open(TMP+"/im.bin","wb") as fb:rows=[one(t,i,fb,jobs) for i,t in enumerate(todo[c:c+8])]
-    json.dump(rows,open(TMP+"/rows.json","w"));json.dump(jobs,open(TMP+"/jobs.json","w"));subprocess.run(["node","jsqr_bench.cjs",TMP],check=True,stdout=subprocess.DEVNULL)
+    json.dump(rows,open(TMP+"/rows.json","w"));json.dump(jobs,open(TMP+"/jobs.json","w"));subprocess.run(["node","src/jsqr_bench.cjs",TMP],check=True,stdout=subprocess.DEVNULL)
     for i,v,a,b,t,s in json.load(open(TMP+"/jsqr.json")):rows[i]["d"]["jsqr|"+v]=[s] if s else []
     with open(OUT,"a",encoding="utf8") as f:f.writelines(json.dumps(r,ensure_ascii=False)+"\n" for r in rows)
 print("rows",sum(1 for _ in open(OUT,encoding="utf8")),"of",N0)

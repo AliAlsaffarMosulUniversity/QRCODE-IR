@@ -30,5 +30,5 @@ if __name__=="__main__":
         z=Z[np.sort(r.integers(0,N,B))];z=np.rot90(z,r.integers(4),(2,3))
         if r.random()<.5:z=z[...,::-1]
         run=.99*run+.01*float(step(*prep(z)));n+=1
-        if n%500==0:lg.append((n,run,val()));print(n,round(run,4),"module error",round(lg[-1][2],4),round(time.time()-t0),flush=True);m.save_weights("motion.weights.h5")
-    print("steps",n,"val",val());m.save_weights("motion.weights.h5");np.save("motion_log.npy",lg)
+        if n%500==0:lg.append((n,run,val()));print(n,round(run,4),"module error",round(lg[-1][2],4),round(time.time()-t0),flush=True);m.save_weights("weights/motion.weights.h5")
+    print("steps",n,"val",val());m.save_weights("weights/motion.weights.h5");np.save("motion_log.npy",lg)

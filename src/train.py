@@ -33,5 +33,5 @@ while (f:=(time.time()-t0)/60/mins)<1:
     if r.random()<.5:x=x[:,::-1];y=y[:,::-1]
     run=.98*run+.02*float(step(tf.constant(x[...,None]/np.float32(255)),tf.constant(y[...,None]/np.float32(255))));n+=1
     if n%500==0:log.append((n,run,val()));print(n,round(run,4),round(log[-1][2],4),round(time.time()-t0),flush=True)
-print("steps",n,"val",val());m.save_weights(kind+".weights.h5");np.save(kind+"_log.npy",log)
+print("steps",n,"val",val());m.save_weights("weights/"+kind+".weights.h5");np.save(kind+"_log.npy",log)
 np.savez(kind+"_w.npz",*m.get_weights())

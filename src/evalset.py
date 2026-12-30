@@ -6,10 +6,10 @@ import importlib.util
 mode=sys.argv[1]  # val | test | sweep | real
 os.makedirs(mode,exist_ok=True)
 def nets():
-    import tensorflow as tf;src=open("train.py").read().split("m=srcnn()")[0].replace("kind,mins=sys.argv[1],float(sys.argv[2])","pass")
+    import tensorflow as tf;src=open("src/train.py").read().split("m=srcnn()")[0].replace("kind,mins=sys.argv[1],float(sys.argv[2])","pass")
     ns={};exec(src,ns);out={}
     for k in("struct","gray","srcnn"):
-        m=ns["srcnn"]() if k=="srcnn" else ns["unet"]();m.load_weights(k+".weights.h5");f=tf.function(lambda t,m=m:m(t,training=False),input_signature=[tf.TensorSpec((1,None,None,1))]);out[k]=f
+        m=ns["srcnn"]() if k=="srcnn" else ns["unet"]();m.load_weights("weights/"+k+".weights.h5");f=tf.function(lambda t,m=m:m(t,training=False),input_signature=[tf.TensorSpec((1,None,None,1))]);out[k]=f
     return out
 N=nets();TM={}
 def run(k,g):
@@ -29,7 +29,7 @@ def ops(g):
     if mode=="sweep":return {"raw":g,"gray":run("gray",g),"struct":run("struct",g)}
     return {"raw":g,"clahe":clahe.apply(g),"unsharp":cv2.addWeighted(g,3,cv2.GaussianBlur(g,(0,0),3),-2,0),"sauvola":sauvola(cv2.GaussianBlur(g,(0,0),1)),"rl":rl(g),
       "srcnn":run("srcnn",g),"gray":run("gray",g),"struct":run("struct",g),"struct_half":run("struct",rs(g,.5)),"struct_x15":run("struct",rs(g,1.5))}
-W=cv2.wechat_qrcode_WeChatQRCode("detect.prototxt","detect.caffemodel","sr.prototxt","sr.caffemodel");O=cv2.QRCodeDetector()
+W=cv2.wechat_qrcode_WeChatQRCode("third_party/detect.prototxt","third_party/detect.caffemodel","third_party/sr.prototxt","third_party/sr.caffemodel");O=cv2.QRCodeDetector()
 DEC={"zxing":lambda g:[r.text for r in zxingcpp.read_barcodes(g,formats=zxingcpp.BarcodeFormat.QRCode)],"zbar":lambda g:[r.data.decode("utf8","replace") for r in zb(g)],"opencv":lambda g:[O.detectAndDecode(g)[0]],"wechat":lambda g:list(W.detectAndDecode(cv2.cvtColor(g,cv2.COLOR_GRAY2BGR))[0])}
 def feats(g):
     l=cv2.Laplacian(g,cv2.CV_32F);x=g.astype(np.float32);hp=x-cv2.GaussianBlur(x,(0,0),1.5);a=np.percentile(g,(2,50,98));gx=cv2.Sobel(x,cv2.CV_32F,1,0);gy=cv2.Sobel(x,cv2.CV_32F,0,1);e=cv2.GaussianBlur(gx*gx+gy*gy,(0,0),12)

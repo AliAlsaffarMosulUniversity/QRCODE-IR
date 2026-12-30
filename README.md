@@ -1,110 +1,140 @@
 # Compact neural restoration for degraded QR codes
 
-Code, trained weights and results for the paper "Compact Neural Restoration with Decode Verification for Reading Degraded QR Codes" (Ali A. Alsaffar).
+Code, trained weights, protocols and results of the study "Compact Neural Restoration with Decode Verification for Reading Degraded QR Codes" by Ali A. Alsaffar, University of Mosul.
+
+An image is always decoded in its original form first. A small network restores it only when that fails.
+
+![Architecture of the networks](figures/figure1_architecture.png)
+
+## Contents
+
+| Folder | What it holds |
+| --- | --- |
+| `src/` | All scripts. Run them from the top folder of the repository |
+| `src/lenet/` | Comparison with LENet |
+| `src/app_test/` | Test in the revised QR-IRAQ application |
+| `weights/` | Trained networks: `gray` (G), `struct` (S), `motion` (M), `srcnn`, retrained LENet |
+| `weights/seeds/` | Networks G and S from three further training runs |
+| `protocols/` | Test plans, committed before the tests they describe |
+| `results/` | Summaries and per-image outputs |
+| `figures/` | Figures 1 to 6 of the paper |
+| `data_lists/` | Reference lists of the BoofCV set, and the photographs used for design in the motion test |
+| `third_party/` | jsQR and the WeChat models, with their licences |
+
+The images are on the [`data` branch](https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR/tree/data) (about 760 MB).
 
 ## Main results
 
-Reading rate on 1,350 synthetic test images (nine conditions):
+Reading rate with the jsQR decoder:
 
-| Method | Reading rate |
-| --- | --- |
-| jsQR alone | 65.9% |
-| Four classical operators in a cascade + jsQR | 78.3% |
-| WeChat detector alone | 79.3% |
-| Proposed cascade + jsQR | 87.0% |
+| Test set | Images | Original image | Classical operators | Networks G and S | Network M |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Synthetic, nine conditions | 1,350 | 65.9% | 78.3% | **87.0%** | 84.4% |
+| BoofCV photographs, mixed degradations | 533 | 41.3% | 51.4% | 52.9% | 50.1% |
+| ZXing photographs, mostly easy | 179 | 85.5% | 87.7% | 88.3% | 88.3% |
+| Photographs with severe motion blur | 727 | 7.0% | 15.1% | 17.7% | **22.3%** |
 
-On 179 real photographs from the ZXing project, most of them easy, jsQR went from 153 to 158 images read. On severe real motion blur the gains are smaller; see below.
+What the results do not show:
 
-![Reading rate by condition](figures/fig3.png)
+- On the BoofCV photographs the networks are not significantly better than the classical operators, and decoding at three image scales reads more (56.5%).
+- Dedicated deblurring methods report far higher rates on the motion benchmark.
+- LENet matches or exceeds network G once it is trained on the same synthetic data.
+
+## Where each result of the paper comes from
+
+| Paper | File | Script |
+| --- | --- | --- |
+| Tables 4 to 6 | `results/final.json` | `src/final.py` |
+| Tables 7 and 8 | `results/boofcv_summary.txt` | `src/boofcv_analyse.py` |
+| Table 9 | `results/motion_benchmark/summary.csv` | `src/analyse_motion.py` |
+| Table 10 | `results/seeds_summary.csv` | `src/analyse_seeds.py` |
+| Table 11 | `results/lenet_summary.csv`, `results/lenet_enlarged_summary.csv` | `src/lenet/analyse.py` |
+| Revised application | `results/app_test_summary.txt` | `src/app_test/analyse.py` |
+| Network M on synthetic images | `results/test_m0` to `results/test_m4` | `src/final_m.py` |
+| Figures 1 and 2 | `figures/` | `src/fig_architecture.py` |
+| Figures 3 and 4 | `results/final.json`, `results/sweep.json` | `src/fig_conditions_severity.py` |
+| Figure 5 | `figures/` | `src/fig_examples.py` |
+| Figure 6 | `results/motion_benchmark/summary.csv` | `src/fig_motion.py` |
 
 ## Install
 
+    git clone --single-branch https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR.git
+    cd QRCODE-IR
     pip install -r requirements.txt
 
-Node.js is also needed, because jsQR runs in JavaScript.
+Node.js is also needed, because jsQR runs in JavaScript. The LENet comparison also needs PyTorch.
 
-## Reproduce the paper
-
-1. `python gen.py` renders the training patches.
-2. `python train.py gray 21`, `python train.py struct 21`, `python train.py srcnn 21` train the three networks. The number is the time budget in minutes, so step counts depend on the machine.
-3. `python evalset.py test` then `node jsqr_run.cjs test` evaluates one image set. Use `val`, `test`, `sweep` or `real`.
-4. `python casc.py` selects the cascade order on the validation set.
-5. `python final.py` computes the tables and statistics from the folders `test` and `real`.
-
-To recompute the published statistics without running the networks:
-
-    cp -r results/val results/test results/real .
-    python final.py
-
-For `real`, clone https://github.com/zxing/zxing into this folder, or set `ZXING_DIR` to where it is.
-
-## Real motion blur: 955-photo benchmark
-
-Download QR_DEB_TRL_DATASET (Zeng et al., CC BY 4.0; link in https://github.com/zengzhi2015/qr-deblur). Then:
-
-    python bench2.py path/to/QR_DEB_TRL_DATASET test.jsonl 600 test
-    python analyse_motion.py test.jsonl
-
-`dev_ids.txt` lists the 228 photographs used for design; the other 727 are the test set. `PROTOCOL.md` was committed before the test. One test photograph (s01_zoom_031) had been processed earlier with networks G and S to check the script; it was not read then or in the test.
-
-| jsQR on 727 real photographs | Reading rate |
-| --- | --- |
-| Original photograph | 7.0% |
-| Classical cascade | 15.1% |
-| Networks G and S | 17.7% |
-| Network M | 22.3% |
-
-Dedicated deblurring methods report far higher rates on this benchmark. All results are in `results/motion_benchmark/summary.csv`.
-
-Network M is trained with `gen_motion.py 5000` and `train_motion.py 100`.
-
-## Third-party files
-
-`jsqr.cjs` is jsQR (https://github.com/cozmo/jsQR). `detect.*` and `sr.*` are the WeChat QR models (https://github.com/WeChatCV/opencv_3rdparty). Each keeps its own licence.
-
-The code was written and the experiments were run with the help of Claude (Anthropic).
-
-
-## BoofCV test (real photographs, mixed degradations)
-
-Protocol: `PROTOCOL_BOOFCV.md` (committed before any image was decoded). Results: `results/boofcv_summary.txt`.
-
-    python boofcv_run.py qrcodes_v4.zip single boofcv/single.jsonl 120
-    python boofcv_run.py qrcodes_v4.zip codes boofcv/codes.jsonl 120
-    python boofcv_analyse.py boofcv/single.jsonl boofcv/codes.jsonl
-
-The photographs come from boofcv.org and are not redistributed. The reference lists in `boofcv/` come from github.com/libscanner/qr-benchmark (MIT-0).
-
-## Repeated training
-
-`PROTOCOL_SEEDS.md` was committed before the runs. Weights are in `seeds/`, rates in `results/seeds_summary.csv`.
-
-    python train_seed.py gray 101 4420
-    python train_seed.py struct 101 4575
-    python eval_seed.py 101 path/to/data qrcodes_v4.zip
-    python analyse_seeds.py path/to/data path/to/motion_test_per_image.jsonl
-
-`path/to/data` is the `data` folder of the `data` branch. `boofcv/single.jsonl` is written by `boofcv_run.py`.
-
-## Comparison with LENet and test in the revised application
-
-Protocol: `PROTOCOL_LENET_APP.md`. Results: `results/lenet_summary.csv`, `results/lenet_enlarged_summary.csv`, `results/app_test_summary.txt`.
-The architecture file and the published weights of LENet come from https://github.com/leejianping/ADNet and are not copied here (set `ADNET` to a clone of it). `lenet/lenet_retrained.pth` holds the weights trained in this study.
-
-    python lenet/train.py 0.004 4420 4420 lenet/lenet_retrained.pth
-    python lenet/run.py lenet/lenet_retrained.pth 1 path/to/data qrcodes_v4.zip lenet/tmp_out_re.json
-    python lenet/analyse.py path/to/data path/to/motion_test_per_image.jsonl lenet/tmp_out_pub.json lenet/tmp_out_re.json
-    python app_test/run.py path/to/QR-IRAQ qrcodes_v4.zip app_test/out.jsonl
-    python app_test/analyse.py app_test/out.jsonl
-
-## Data
-
-The images and per-image results are on the [`data` branch](https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR/tree/data) (about 760 MB): the synthetic test, validation and severity sets, the 955 motion-blurred photographs (Zeng et al., CC BY 4.0, reduced to grey level at 1000 pixels) and the ZXing test images (Apache License 2.0). The BoofCV photographs must be downloaded from their author.
+To fetch the images:
 
     git clone --single-branch --branch data https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR.git QRCODE-IR-data
 
-To fetch the code without the images, add `--single-branch` when cloning `main`.
+## Reproduce
 
-## Licence
+Recompute the published tables without running any network:
 
-Code and trained weights: MIT, copyright 2026 Ali A. Alsaffar (`LICENSE`). Synthetic images on the `data` branch: CC BY 4.0. Third-party files keep their own licences; see `THIRD_PARTY_NOTICES.md`.
+    python src/final.py
+    python src/final_m.py
+
+Synthetic images and ZXing photographs (`val`, `test`, `sweep` or `real`; for `real`, set `ZXING_DIR` to a clone of https://github.com/zxing/zxing):
+
+    python src/evalset.py test
+    node src/jsqr_run.cjs test
+    python src/final.py
+
+Training. The number is the time budget in minutes, so step counts depend on the machine:
+
+    python src/gen.py
+    python src/train.py gray 21
+    python src/train.py struct 21
+    python src/train.py srcnn 21
+    python src/casc.py
+    python src/gen_motion.py 5000
+    python src/train_motion.py 100
+
+BoofCV. The photographs come from https://boofcv.org and are not redistributed:
+
+    python src/boofcv_run.py qrcodes_v4.zip single data_lists/boofcv/single.jsonl 120
+    python src/boofcv_run.py qrcodes_v4.zip codes data_lists/boofcv/codes.jsonl 120
+    python src/boofcv_analyse.py data_lists/boofcv/single.jsonl data_lists/boofcv/codes.jsonl
+
+Motion benchmark. Download QR_DEB_TRL_DATASET (Zeng et al., CC BY 4.0; link in https://github.com/zengzhi2015/qr-deblur):
+
+    python src/bench2.py path/to/QR_DEB_TRL_DATASET motion_test.jsonl 600 test
+    python src/analyse_motion.py motion_test.jsonl
+
+Repeated training, where `path/to/data` is the `data` folder of the `data` branch:
+
+    python src/train_seed.py gray 101 4420
+    python src/train_seed.py struct 101 4575
+    python src/eval_seed.py 101 path/to/data qrcodes_v4.zip
+    python src/analyse_seeds.py path/to/data motion_test.jsonl
+
+LENet. The architecture file and the published weights come from https://github.com/leejianping/ADNet; set `ADNET` to a clone of it:
+
+    python src/lenet/train.py 0.004 4420 4420 weights/lenet_retrained.pth
+    python src/lenet/run.py weights/lenet_retrained.pth 1 path/to/data qrcodes_v4.zip tmp/lenet_re.json
+    python src/lenet/analyse.py path/to/data motion_test.jsonl tmp/lenet_pub.json tmp/lenet_re.json
+
+Revised application:
+
+    python src/app_test/run.py path/to/QR-IRAQ qrcodes_v4.zip app_test.jsonl
+    python src/app_test/analyse.py app_test.jsonl
+
+## Protocols
+
+The plans were committed before the tests. The files were moved to `protocols/` on 31 December 2026 without changing their text, so the paths they mention are the older ones. The original commits are:
+
+| Protocol | Commit |
+| --- | --- |
+| `PROTOCOL_MOTION.md` (first named `PROTOCOL.md`) | `ebdea97` |
+| `PROTOCOL_BOOFCV.md` | `a8bbf64` |
+| `PROTOCOL_SEEDS.md` | `8a53616` |
+| `PROTOCOL_LENET_APP.md` | `8f1a42d`; the marked addition is `c1183d0` |
+
+One motion test photograph (s01_zoom_031) had been processed earlier with networks G and S to check the script. It was not read then or in the test.
+
+## Licence and citation
+
+Code and trained weights: MIT (`LICENSE`). Synthetic images on the `data` branch: CC BY 4.0. Third-party files keep their own licences; see `THIRD_PARTY_NOTICES.md`. To cite this repository, use `CITATION.cff`.
+
+The code was written and the experiments were run with the help of Claude (Anthropic).

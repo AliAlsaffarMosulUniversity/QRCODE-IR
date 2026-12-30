@@ -44,4 +44,4 @@ def stepbad(ok,bad,d,o):
 print("real wrong first payload: raw/casc",{d:(stepbad(okr,badr,d,["raw"]),stepbad(okr,badr,d,CO)) for d in("jsqr","zxing","zbar","opencv","wechat")})
 for d in("jsqr","zxing","zbar","opencv","wechat"):
     x,y=MR["prop_"+d],MR[d];n1=int((x&~y).sum());print(d,"real gain",n1,"p=%.3g"%(binomtest(n1,n1,.5).pvalue if n1 else 1))
-json.dump(out,open("final.json","w"),default=float)
+json.dump(out,open("results/final.json","w"),default=float)

@@ -1,11 +1,11 @@
-"""python app_test/run.py APP_DIR BOOFCV_ZIP OUT.jsonl   Still-image scanning of QR-IRAQ (commit 9930524), then networks or classical operators."""
-import sys,os,json,csv,zipfile,subprocess;sys.path.insert(0,".")
-APP,Z,OUT=sys.argv[1:4];TMP="tmp_app";sys.argv=["x",TMP];exec(open("evalset.py").read().split("def feats(g):")[0]);z=zipfile.ZipFile(Z)
-R=lambda f:list(csv.DictReader(open("boofcv/"+f,encoding="utf8"),delimiter=";"));B={r["file"]:r["source"].replace("qrcodes_v4/","qrcodes/") for r in R("list.csv")}
+"""python src/app_test/run.py APP_DIR BOOFCV_ZIP OUT.jsonl   Still-image scanning of QR-IRAQ (commit 9930524), then networks or classical operators."""
+import sys,os,json,csv,zipfile,subprocess;sys.path.insert(0,"src")
+APP,Z,OUT=sys.argv[1:4];TMP="tmp_app";sys.argv=["x",TMP];exec(open("src/evalset.py").read().split("def feats(g):")[0]);z=zipfile.ZipFile(Z)
+R=lambda f:list(csv.DictReader(open("data_lists/boofcv/"+f,encoding="utf8"),delimiter=";"));B={r["file"]:r["source"].replace("qrcodes_v4/","qrcodes/") for r in R("list.csv")}
 def dec(ims):
     with open(TMP+"/im.bin","wb") as f:
         for h in ims:f.write(np.ascontiguousarray(h).tobytes())
-    json.dump([[h.shape[1],h.shape[0],1 if h.ndim==2 else 3] for h in ims],open(TMP+"/jobs.json","w"));subprocess.run(["node","app_test/dec.cjs",APP,TMP],check=True);return json.load(open(TMP+"/out.json"))
+    json.dump([[h.shape[1],h.shape[0],1 if h.ndim==2 else 3] for h in ims],open(TMP+"/jobs.json","w"));subprocess.run(["node","src/app_test/dec.cjs",APP,TMP],check=True);return json.load(open(TMP+"/out.json"))
 pad=lambda h:cv2.copyMakeBorder(h,24,24,24,24,cv2.BORDER_CONSTANT,value=(255,)*3)
 rz=lambda x,k:x if k==1 else cv2.resize(x,(max(1,int(x.shape[1]*k)),max(1,int(x.shape[0]*k))),interpolation=cv2.INTER_AREA if k<1 else cv2.INTER_LINEAR)
 done={json.loads(l)["file"] for l in open(OUT,encoding="utf8")} if os.path.exists(OUT) else set()

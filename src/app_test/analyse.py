@@ -1,10 +1,10 @@
-"""python app_test/analyse.py app_test/out.jsonl"""
-import sys,json,collections as C,numpy as np;sys.path.insert(0,".")
+"""python src/app_test/analyse.py app_test/out.jsonl"""
+import sys,json,collections as C,numpy as np;sys.path.insert(0,"src")
 from boofcv_analyse import public,T,nz
 from scipy.stats import binomtest
 rows=[json.loads(l) for l in open(sys.argv[1],encoding="utf8")];acc=C.defaultdict(set)
 try:
-    for l in open("boofcv/single.jsonl",encoding="utf8"):
+    for l in open("data_lists/boofcv/single.jsonl",encoding="utf8"):
         r=json.loads(l)
         for o in r["d"].values():
             for x in o:

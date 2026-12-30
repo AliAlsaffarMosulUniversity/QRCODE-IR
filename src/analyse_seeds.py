@@ -1,4 +1,4 @@
-"""python analyse_seeds.py DATA_DIR MOTION_TEST.jsonl
+"""python src/analyse_seeds.py DATA_DIR MOTION_TEST.jsonl
 As in boofcv_analyse.py, a payload that differs from an accepted one only by white space is accepted (needs boofcv/single.jsonl)."""
 import json,sys,csv,numpy as np;np.set_printoptions(legacy='1.25')
 from boofcv_analyse import public,T,nz
@@ -16,16 +16,16 @@ cl["motion"]={k:any((d.get("jsqr|"+q) or [0])[0] for q in K) for k,d in mt.items
 cl["boofcv"]={r["file"]:bool(int(r["jsqr|classical cascade"])) for r in csv.DictReader(open(D+"/boofcv/outcomes_single.csv"))}
 runs={};wrong={}
 acc={}
-for l in open("boofcv/single.jsonl",encoding="utf8"):
+for l in open("data_lists/boofcv/single.jsonl",encoding="utf8"):
     r=json.loads(l)
     for o in r["d"].values():
         for x in o:
             if {public(x),public(x.strip())}&T[r["id"][0]]:acc.setdefault(r["id"][0],set()).add(nz(x))
 for e in("orig","101","102","103"):
-    for a,f,t,st,x in json.load(open(f"seeds/tmp_out_{e}.json")):
+    for a,f,t,st,x in json.load(open(f"tmp/out_{e}.json")):
         if a=="boofcv" and x and {public(x),public(x.strip())}&T[f]:acc.setdefault(f,set()).add(nz(x))
 for e in("orig","101","102","103"):
-    for a,f,t,st,x in json.load(open(f"seeds/tmp_out_{e}.json")):
+    for a,f,t,st,x in json.load(open(f"tmp/out_{e}.json")):
         g=(nz(x) in acc.get(f,())) if a=="boofcv" else x!="" and norm(x)==norm(t)
         runs.setdefault(a,{}).setdefault(e,{})[f]=g
         if x and not g:wrong.setdefault(a,{}).setdefault(e,[]).append(f)

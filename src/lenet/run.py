@@ -1,5 +1,5 @@
-"""python lenet/run.py WEIGHTS IN_CHANNELS DATA_DIR BOOFCV_ZIP OUT.json [SCALE]   One pass of LENet for images that jsQR or ZXing-C++ does not decode directly."""
-import sys,json,csv,zipfile,subprocess,os,time,cv2,numpy as np,torch,zxingcpp;sys.path.insert(0,"lenet");from net import LENet
+"""python src/lenet/run.py WEIGHTS IN_CHANNELS DATA_DIR BOOFCV_ZIP OUT.json [SCALE]   One pass of LENet for images that jsQR or ZXing-C++ does not decode directly."""
+import sys,json,csv,zipfile,subprocess,os,time,cv2,numpy as np,torch,zxingcpp;sys.path.insert(0,"src/lenet");from net import LENet
 W,ch,DATA,Z,OUT=sys.argv[1],int(sys.argv[2]),*sys.argv[3:6];SC=float(sys.argv[6]) if len(sys.argv)>6 else 1;TMP="tmp_lenet%g"%SC;os.makedirs(TMP,exist_ok=True)
 c=torch.load(W,map_location="cpu",weights_only=True);m=LENet(ch);m.load_state_dict(c.get("params",c));m.eval()
 gray=lambda x:cv2.cvtColor(x,cv2.COLOR_BGR2GRAY)
@@ -13,7 +13,7 @@ def jsqr(ims):
     with open(TMP+"/im.bin","wb") as f:
         for h in ims:f.write(h.tobytes())
     json.dump([dict(truth="") for _ in ims],open(TMP+"/rows.json","w"));json.dump([[i,"v",h.shape[1],h.shape[0]] for i,h in enumerate(ims)],open(TMP+"/jobs.json","w"))
-    subprocess.run(["node","jsqr_bench.cjs",TMP],check=True,stdout=subprocess.DEVNULL);o=[""]*len(ims)
+    subprocess.run(["node","src/jsqr_bench.cjs",TMP],check=True,stdout=subprocess.DEVNULL);o=[""]*len(ims)
     for r in json.load(open(TMP+"/jsqr.json")):o[r[0]]=r[5]
     return o
 zx=lambda g:[r.text for r in zxingcpp.read_barcodes(g,formats=zxingcpp.BarcodeFormat.QRCode) if r.text]
@@ -21,8 +21,8 @@ R=lambda f,**k:list(csv.DictReader(open(f,encoding="utf-8-sig"),**k))
 S=[("synthetic",r["file"],r["payload"],lambda f:cv2.imread(DATA+"/synthetic/"+f,0)) for r in R(DATA+"/synthetic/test.csv")]
 S+=[("motion",r["file"],r["payload"],lambda f:cv2.imread(DATA+"/motion_blur/"+f,0)) for r in R(DATA+"/motion_blur/index.csv") if r["part"]=="test"]
 S+=[("zxing",r["id"],r["truth"],lambda f:small(cv2.imread(DATA+"/zxing/"+f))) for r in json.load(open("results/real/rows.json"))]
-z=zipfile.ZipFile(Z);B={r["file"]:r["source"].replace("qrcodes_v4/","qrcodes/") for r in R("boofcv/list.csv",delimiter=";")}
-S+=[("boofcv",r["file"],"",lambda f:small(cv2.imdecode(np.frombuffer(z.read(B[f]),np.uint8),cv2.IMREAD_COLOR|cv2.IMREAD_IGNORE_ORIENTATION))) for r in R("boofcv/counts.csv",delimiter=";") if r["codes"]=="1"]
+z=zipfile.ZipFile(Z);B={r["file"]:r["source"].replace("qrcodes_v4/","qrcodes/") for r in R("data_lists/boofcv/list.csv",delimiter=";")}
+S+=[("boofcv",r["file"],"",lambda f:small(cv2.imdecode(np.frombuffer(z.read(B[f]),np.uint8),cv2.IMREAD_COLOR|cv2.IMREAD_IGNORE_ORIENTATION))) for r in R("data_lists/boofcv/counts.csv",delimiter=";") if r["codes"]=="1"]
 out=[];t0=time.time();n=0
 for c in range(0,len(S),32):
     g=[l(f) for _,f,_,l in S[c:c+32]];j=jsqr(g);q=[zx(h) for h in g];o=[net(h) if not a or not b else None for h,a,b in zip(g,j,q)];k=[i for i,h in enumerate(o) if h is not None];J=dict(zip(k,jsqr([o[i] for i in k]))) if k else {};n+=len(k)

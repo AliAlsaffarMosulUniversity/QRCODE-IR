@@ -1,4 +1,4 @@
-"""python boofcv_analyse.py single.jsonl codes.jsonl"""
+"""python src/boofcv_analyse.py single.jsonl codes.jsonl"""
 import json,sys,csv,hashlib,re,collections as C,numpy as np
 from scipy.stats import binomtest
 CTRL='NUL SOH STX ETX EOT ENQ ACK BEL BS HT LF VT FF CR SO SI DLE DC1 DC2 DC3 DC4 NAK SYN ETB CAN EM SUB ESC FS GS RS US'.split()
@@ -7,7 +7,7 @@ def public(c):  # form used by the published reference list
     for n in CTRL:c=c.replace(f'<{n}>',' ')
     c=''.join(' ' if ord(k)<32 else k for k in c);return c if LINK.match(c) and not PRIV.search(c) else 'sha256:'+hashlib.sha256(c.encode('utf-8','surrogatepass')).hexdigest()
 T=C.defaultdict(set)
-for r in csv.DictReader(open("boofcv/truth.csv",encoding="utf8"),delimiter=";"):T[r["file"]].add(r["code"])
+for r in csv.DictReader(open("data_lists/boofcv/truth.csv",encoding="utf8"),delimiter=";"):T[r["file"]].add(r["code"])
 nz=lambda t:" ".join(t.split());ld=lambda f:[json.loads(l) for l in open(f,encoding="utf8")]
 FIRST=["raw","gray","struct_x15","struct"];S={"original":["raw"],"first cascade":FIRST,"classical cascade":["raw","rl","sauvola","clahe","unsharp"],"application policy":["raw","app600","app400"],"motion cascade":["raw","ms1","mg1.5","ms1.5"]}
 def table(rows,single):
