@@ -86,6 +86,17 @@ The photographs come from boofcv.org and are not redistributed. The reference li
 
 `path/to/data` is the `data` folder of the `data` branch. `boofcv/single.jsonl` is written by `boofcv_run.py`.
 
+## Comparison with LENet and test in the revised application
+
+Protocol: `PROTOCOL_LENET_APP.md`. Results: `results/lenet_summary.csv`, `results/lenet_enlarged_summary.csv`, `results/app_test_summary.txt`.
+The architecture file and the published weights of LENet come from https://github.com/leejianping/ADNet and are not copied here (set `ADNET` to a clone of it). `lenet/lenet_retrained.pth` holds the weights trained in this study.
+
+    python lenet/train.py 0.004 4420 4420 lenet/lenet_retrained.pth
+    python lenet/run.py lenet/lenet_retrained.pth 1 path/to/data qrcodes_v4.zip lenet/tmp_out_re.json
+    python lenet/analyse.py path/to/data path/to/motion_test_per_image.jsonl lenet/tmp_out_pub.json lenet/tmp_out_re.json
+    python app_test/run.py path/to/QR-IRAQ qrcodes_v4.zip app_test/out.jsonl
+    python app_test/analyse.py app_test/out.jsonl
+
 ## Data
 
 The images and per-image results are on the [`data` branch](https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR/tree/data) (about 760 MB): the synthetic test, validation and severity sets, the 955 motion-blurred photographs (Zeng et al., CC BY 4.0, reduced to grey level at 1000 pixels) and the ZXing test images (Apache License 2.0). The BoofCV photographs must be downloaded from their author.

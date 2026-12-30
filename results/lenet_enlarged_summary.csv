@@ -1,0 +1,9 @@
+set,decoder,images,original,network G,version,LENet,G minus LENet,low,high,G only,LENet only,p
+synthetic,jsqr,1350,65.9,85.3,published enlarged x2,66.2,19.0,17.3,20.7,257,0,8.6e-78
+synthetic,zxing,1350,74.4,86.6,published enlarged x2,74.7,11.9,10.3,13.6,161,0,6.8e-49
+boofcv,jsqr,533,41.3,49.3,published enlarged x2,42.4,6.9,4.7,9.4,40,3,3e-09
+boofcv,zxing,533,67.5,70.0,published enlarged x2,68.9,1.1,0.0,2.4,9,3,0.15
+zxing,jsqr,179,85.5,87.2,published enlarged x2,86.6,0.6,-1.7,3.4,3,2,1
+zxing,zxing,179,92.2,93.9,published enlarged x2,92.7,1.1,0.0,2.8,2,0,0.5
+motion,jsqr,727,7.0,12.8,published enlarged x2,7.2,5.6,4.0,7.4,42,1,1e-11
+motion,zxing,727,13.5,15.8,published enlarged x2,13.6,2.2,1.1,3.4,17,1,0.00014
