@@ -1,5 +1,5 @@
 """python app_test/run.py APP_DIR BOOFCV_ZIP OUT.jsonl   Still-image scanning of QR-IRAQ (commit 9930524), then networks or classical operators."""
-import sys,os,json,csv,zipfile,subprocess
+import sys,os,json,csv,zipfile,subprocess;sys.path.insert(0,".")
 APP,Z,OUT=sys.argv[1:4];TMP="tmp_app";sys.argv=["x",TMP];exec(open("evalset.py").read().split("def feats(g):")[0]);z=zipfile.ZipFile(Z)
 R=lambda f:list(csv.DictReader(open("boofcv/"+f,encoding="utf8"),delimiter=";"));B={r["file"]:r["source"].replace("qrcodes_v4/","qrcodes/") for r in R("list.csv")}
 def dec(ims):

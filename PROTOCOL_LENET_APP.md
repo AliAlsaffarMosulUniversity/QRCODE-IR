@@ -21,3 +21,7 @@ LENet (Li et al., arXiv:2510.12098; 0.29 million parameters) is the published ne
 - If the application finds nothing, the grey image (longer side at most 1000 pixels) is processed by G, by S at 1.5 and by S, and each output is decoded with the same decoder and settings. For comparison the same is done with Richardson-Lucy, Sauvola, CLAHE and unsharp masking.
 - Reported: photographs read by the application, by the application followed by the networks and by the application followed by the classical operators, with a paired exact test between the last two.
 - As in `PROTOCOL_BOOFCV.md`, only payloads in the published reference list count as read.
+
+## Addition to part A (30 December 2026, after the results of the published version were seen)
+
+The published weights read almost nothing beyond the original images. A check with the authors' own blur generator showed that the weights were loaded correctly and that they work on codes with modules of about 14 pixels, but not on small codes; the modules in the present test sets are smaller. In fairness to LENet, the published version is therefore also run on images enlarged by a factor of 2. This analysis was not planned and is reported as such; it does not enter the correction for multiple comparisons.

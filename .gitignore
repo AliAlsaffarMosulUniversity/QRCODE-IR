@@ -14,7 +14,7 @@ tmp_b*/
 boofcv/*.jsonl
 tmp_seed/
 seeds/tmp_*
-tmp_lenet/
+tmp_lenet*/
 lenet/tmp_*
 tmp_app/
 app_test/*.jsonl

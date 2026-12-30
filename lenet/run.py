@@ -1,10 +1,11 @@
-"""python lenet/run.py WEIGHTS IN_CHANNELS DATA_DIR BOOFCV_ZIP OUT.json   One pass of LENet for images that jsQR or ZXing-C++ does not decode directly."""
+"""python lenet/run.py WEIGHTS IN_CHANNELS DATA_DIR BOOFCV_ZIP OUT.json [SCALE]   One pass of LENet for images that jsQR or ZXing-C++ does not decode directly."""
 import sys,json,csv,zipfile,subprocess,os,time,cv2,numpy as np,torch,zxingcpp;sys.path.insert(0,"lenet");from net import LENet
-W,ch,DATA,Z,OUT=sys.argv[1],int(sys.argv[2]),*sys.argv[3:6];TMP="tmp_lenet";os.makedirs(TMP,exist_ok=True)
+W,ch,DATA,Z,OUT=sys.argv[1],int(sys.argv[2]),*sys.argv[3:6];SC=float(sys.argv[6]) if len(sys.argv)>6 else 1;TMP="tmp_lenet%g"%SC;os.makedirs(TMP,exist_ok=True)
 c=torch.load(W,map_location="cpu",weights_only=True);m=LENet(ch);m.load_state_dict(c.get("params",c));m.eval()
 gray=lambda x:cv2.cvtColor(x,cv2.COLOR_BGR2GRAY)
 def small(x):k=min(1,1000/max(x.shape[:2]));return gray(x if k==1 else cv2.resize(x,None,fx=k,fy=k,interpolation=cv2.INTER_AREA))
 def net(g):
+    if SC!=1:g=cv2.resize(g,None,fx=SC,fy=SC,interpolation=cv2.INTER_CUBIC)
     h,w=g.shape;p=cv2.copyMakeBorder(g,0,-h%8,0,-w%8,cv2.BORDER_REPLICATE);x=torch.from_numpy(p)[None,None].float()/255
     with torch.no_grad():o=m(x.expand(1,ch,-1,-1)).mean(1)[0,:h,:w]
     return (o.clamp(0,1)*255).round().byte().numpy()
