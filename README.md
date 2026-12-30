@@ -75,6 +75,17 @@ Protocol: `PROTOCOL_BOOFCV.md` (committed before any image was decoded). Results
 
 The photographs come from boofcv.org and are not redistributed. The reference lists in `boofcv/` come from github.com/libscanner/qr-benchmark (MIT-0).
 
+## Repeated training
+
+`PROTOCOL_SEEDS.md` was committed before the runs. Weights are in `seeds/`, rates in `results/seeds_summary.csv`.
+
+    python train_seed.py gray 101 4420
+    python train_seed.py struct 101 4575
+    python eval_seed.py 101 path/to/data qrcodes_v4.zip
+    python analyse_seeds.py path/to/data path/to/motion_test_per_image.jsonl
+
+`path/to/data` is the `data` folder of the `data` branch. `boofcv/single.jsonl` is written by `boofcv_run.py`.
+
 ## Data
 
 The images and per-image results are on the [`data` branch](https://github.com/AliAlsaffarMosulUniversity/QRCODE-IR/tree/data) (about 760 MB): the synthetic test, validation and severity sets, the 955 motion-blurred photographs (Zeng et al., CC BY 4.0, reduced to grey level at 1000 pixels) and the ZXing test images (Apache License 2.0). The BoofCV photographs must be downloaded from their author.
