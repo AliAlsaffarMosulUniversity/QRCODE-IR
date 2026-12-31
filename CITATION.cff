@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these data, please cite this repository."
-title: "Compact Neural Restoration with Decode Verification for Reading Degraded QR Codes: code, weights and results"
+title: "When Does Neural Restoration Help QR Code Reading? A Comparison with Classical Processing on Synthetic and Real Images: code, weights and results"
 type: software
 authors:
   - family-names: Alsaffar

@@ -1,8 +1,8 @@
 # Compact neural restoration for degraded QR codes
 
-Code, trained weights, protocols and results of the study "Compact Neural Restoration with Decode Verification for Reading Degraded QR Codes" by Ali A. Alsaffar, University of Mosul.
+Code, trained weights, protocols and results of the study "When Does Neural Restoration Help QR Code Reading? A Comparison with Classical Processing on Synthetic and Real Images" by Ali A. Alsaffar, University of Mosul.
 
-An image is always decoded in its original form first. A small network restores it only when that fails.
+The study compares neural restoration with classical processing. An image is always decoded in its original form first. A small network restores it only when that fails.
 
 ![Architecture of the networks](figures/figure1_architecture.png)
 
